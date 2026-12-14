@@ -86,8 +86,8 @@
     "stars": 100,
     "issues": 7,
     "branch": "",
-    "updated": "2023-08-22T04:11:51.000Z",
-    "commits": 1,
+    "updated": "2023-08-22T03:58:54Z",
+    "commits": 75,
     "status": 5,
     "note": "Don't use - SDNext has integrated (and better) Kandinsky support",
     "long-description": ""
@@ -170,8 +170,8 @@
     "stars": 460,
     "issues": 30,
     "branch": "master",
-    "updated": "2023-01-23T08:45:27.000Z",
-    "commits": 1,
+    "updated": "2023-01-06T10:59:30Z",
+    "commits": 6,
     "status": 0,
     "note": ""
   },
@@ -191,8 +191,8 @@
     "stars": 1882,
     "issues": 1,
     "branch": "main",
-    "updated": "2026-11-16T15:50:02.000Z",
-    "commits": 1,
+    "updated": "2025-09-17T21:59:03Z",
+    "commits": 1530,
     "status": 0,
     "note": ""
   },
@@ -233,8 +233,8 @@
     "stars": 735,
     "issues": 12,
     "branch": "main",
-    "updated": "2024-06-27T11:03:28.000Z",
-    "commits": 1,
+    "updated": "2024-06-27T11:03:26Z",
+    "commits": 240,
     "status": 0,
     "note": ""
   },
@@ -274,8 +274,8 @@
     "stars": 113,
     "issues": 8,
     "branch": "main",
-    "updated": "2023-08-28T13:35:29.000Z",
-    "commits": 1,
+    "updated": "2023-08-28T13:35:26Z",
+    "commits": 129,
     "status": 0,
     "note": ""
   },
@@ -317,8 +317,8 @@
     "stars": 195,
     "issues": 30,
     "branch": "main",
-    "updated": "2024-07-19T18:22:58.000Z",
-    "commits": 1,
+    "updated": "2024-07-19T18:22:56Z",
+    "commits": 34,
     "status": 0,
     "note": ""
   },
@@ -338,8 +338,8 @@
     "stars": 72,
     "issues": 11,
     "branch": "main",
-    "updated": "2023-09-01T20:02:28.000Z",
-    "commits": 1,
+    "updated": "2022-12-04T04:55:54Z",
+    "commits": 20,
     "status": 0,
     "note": ""
   },
@@ -380,8 +380,8 @@
     "stars": 336,
     "issues": 5,
     "branch": "main",
-    "updated": "2024-12-24T12:56:13.000Z",
-    "commits": 1,
+    "updated": "2024-12-24T12:56:13Z",
+    "commits": 40,
     "status": 0,
     "note": ""
   },
@@ -421,8 +421,8 @@
     "stars": 320,
     "issues": 14,
     "branch": "master",
-    "updated": "2023-09-07T20:47:11.000Z",
-    "commits": 1,
+    "updated": "2023-01-19T21:31:06Z",
+    "commits": 45,
     "status": 0,
     "note": ""
   },
@@ -464,8 +464,8 @@
     "stars": 835,
     "issues": 14,
     "branch": "main",
-    "updated": "2026-10-24T16:38:45.000Z",
-    "commits": 1,
+    "updated": "2026-10-24T16:38:45Z",
+    "commits": 709,
     "status": 0,
     "note": ""
   },
@@ -505,8 +505,8 @@
     "stars": 645,
     "issues": 23,
     "branch": "main",
-    "updated": "2026-10-26T17:41:29.000Z",
-    "commits": 1,
+    "updated": "2026-10-26T17:41:29Z",
+    "commits": 330,
     "status": 1,
     "note": ""
   },
@@ -520,14 +520,14 @@
     ],
     "added": "2023-04-16T00:00:00.000Z",
     "created": "2023-03-07T18:26:27.000Z",
-    "pushed": "2026-12-12T18:28:08.000Z",
+    "pushed": "2026-12-13T19:48:00.000Z",
     "long": "zanllp/infinite-image-browsing",
-    "size": 57798,
+    "size": 62084,
     "stars": 1389,
-    "issues": 26,
+    "issues": 25,
     "branch": "",
-    "updated": "2026-12-12T15:36:11Z",
-    "commits": 1484,
+    "updated": "2026-12-13T19:08:02Z",
+    "commits": 1498,
     "status": 1,
     "note": "",
     "long-description": "It's not just an image browser, but also a powerful image manager. Precise image search combined with multi-selection operations allows for filtering/archiving/packaging, greatly increasing efficiency."
@@ -548,8 +548,8 @@
     "stars": 113,
     "issues": 26,
     "branch": "main",
-    "updated": "2023-05-30T07:40:31.000Z",
-    "commits": 1,
+    "updated": "2022-12-09T03:50:47Z",
+    "commits": 36,
     "status": 0,
     "note": ""
   },
@@ -569,8 +569,8 @@
     "stars": 84,
     "issues": 3,
     "branch": "master",
-    "updated": "2023-06-26T08:38:08.000Z",
-    "commits": 1,
+    "updated": "2023-06-26T08:38:08Z",
+    "commits": 20,
     "status": 0,
     "note": ""
   },
@@ -630,19 +630,30 @@
     "stars": 314,
     "issues": 9,
     "branch": "main",
-    "updated": "2025-04-24T22:54:10.000Z",
-    "commits": 1,
+    "updated": "2025-04-24T22:54:10Z",
+    "commits": 130,
     "status": 0,
     "note": ""
   },
   {
-    "name": "Preset Utilities",
+    "name": "sd_web_ui_preset_utils",
     "url": "https://github.com/Gerschel/sd_web_ui_preset_utils",
-    "description": "Preset utility tool for ui. Offers compatibility with custom scr",
+    "description": "Preset Manager moved private",
     "tags": [
       "UI related"
     ],
-    "added": "2022-12-19T00:00:00.000Z"
+    "added": "2022-12-19T00:00:00.000Z",
+    "created": "2022-12-15T10:09:22.000Z",
+    "pushed": "2024-02-18T01:57:24.000Z",
+    "long": "Gerschel/sd_web_ui_preset_utils",
+    "size": 3689,
+    "stars": 248,
+    "issues": 14,
+    "branch": "master",
+    "updated": "2024-02-18T01:57:24Z",
+    "commits": 67,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "openOutpaint-webUI-extension",
@@ -688,13 +699,24 @@
     "note": ""
   },
   {
-    "name": "Aspect Ratio selector",
+    "name": "sd-webui-ar",
     "url": "https://github.com/alemelis/sd-webui-ar",
-    "description": "Adds image aspect ratio selector buttons.",
+    "description": "Select img aspect ratio from presets in sd-webui",
     "tags": [
       "UI related"
     ],
-    "added": "2023-02-04T00:00:00.000Z"
+    "added": "2023-02-04T00:00:00.000Z",
+    "created": "2023-02-02T10:36:43.000Z",
+    "pushed": "2024-03-14T13:24:37.000Z",
+    "long": "alemelis/sd-webui-ar",
+    "size": 21,
+    "stars": 243,
+    "issues": 7,
+    "branch": "main",
+    "updated": "2023-09-26T13:23:07Z",
+    "commits": 32,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "Cozy-Nest",
@@ -711,8 +733,8 @@
     "stars": 370,
     "issues": 24,
     "branch": "main",
-    "updated": "2024-01-30T19:18:53.000Z",
-    "commits": 1,
+    "updated": "2023-10-13T09:29:36Z",
+    "commits": 160,
     "status": 0,
     "note": ""
   },
@@ -731,8 +753,8 @@
     "stars": 302,
     "issues": 9,
     "branch": "main",
-    "updated": "2023-10-02T13:56:13.000Z",
-    "commits": 1,
+    "updated": "2023-04-06T18:22:37Z",
+    "commits": 63,
     "status": 0,
     "note": ""
   },
@@ -772,8 +794,8 @@
     "stars": 2304,
     "issues": 203,
     "branch": "",
-    "updated": "2024-07-19T10:45:59.000Z",
-    "commits": 1,
+    "updated": "2024-05-26T19:33:58Z",
+    "commits": 643,
     "status": 1,
     "note": "",
     "long-description": ""
@@ -827,10 +849,18 @@
       "prompting"
     ],
     "added": "2022-11-04T00:00:00.000Z",
-    "long-description": "",
-    "note": "",
+    "created": "2022-10-11T17:33:14.000Z",
+    "pushed": "2026-11-27T09:55:06.000Z",
+    "long": "DominikDoom/a1111-sd-webui-tagcomplete",
+    "size": 15524,
+    "stars": 2807,
+    "issues": 19,
     "branch": "",
-    "status": 1
+    "updated": "2026-11-27T09:43:00Z",
+    "commits": 567,
+    "status": 1,
+    "note": "",
+    "long-description": ""
   },
   {
     "name": "novelai-2-local-prompt",
@@ -894,13 +924,24 @@
     "note": ""
   },
   {
-    "name": "conditioning-highres-fix",
+    "name": "stable-diffusion-webui-conditioning-highres-fix",
     "url": "https://github.com/klimaleksus/stable-diffusion-webui-conditioning-highres-fix",
-    "description": "This is Extension for rewriting Inpainting conditioning mask str",
+    "description": "Extension for AUTOMATIC1111/stable-diffusion-webui for simplify usage of \"Inpainting conditioning mask strength\", greatly improving \"Highres. fix\" feature for sd-v1-5-inpainting model.",
     "tags": [
       "prompting"
     ],
-    "added": "2022-11-11T00:00:00.000Z"
+    "added": "2022-11-11T00:00:00.000Z",
+    "created": "2022-11-08T17:56:49.000Z",
+    "pushed": "2023-11-11T17:38:43.000Z",
+    "long": "klimaleksus/stable-diffusion-webui-conditioning-highres-fix",
+    "size": 22,
+    "stars": 43,
+    "issues": 0,
+    "branch": "master",
+    "updated": "2023-11-11T17:38:43Z",
+    "commits": 14,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "Model Keyword",
@@ -914,11 +955,11 @@
     "pushed": "2026-11-06T18:00:36.000Z",
     "long": "mix1009/model-keyword",
     "size": 71261,
-    "stars": 270,
+    "stars": 269,
     "issues": 16,
     "branch": "",
-    "updated": "2026-11-06T18:00:36.000Z",
-    "commits": 1,
+    "updated": "2026-11-06T18:00:34Z",
+    "commits": 4398,
     "status": 1,
     "note": "",
     "long-description": ""
@@ -939,8 +980,8 @@
     "stars": 243,
     "issues": 1,
     "branch": "master",
-    "updated": "2026-10-27T04:33:02.000Z",
-    "commits": 1,
+    "updated": "2026-10-27T04:32:58Z",
+    "commits": 51,
     "status": 0,
     "note": ""
   },
@@ -957,11 +998,11 @@
     "pushed": "2023-07-20T09:15:41.000Z",
     "long": "AUTOMATIC1111/stable-diffusion-webui-promptgen",
     "size": 218,
-    "stars": 543,
+    "stars": 542,
     "issues": 19,
     "branch": "master",
-    "updated": "2023-07-20T09:15:41.000Z",
-    "commits": 1,
+    "updated": "2023-01-20T11:15:12Z",
+    "commits": 5,
     "status": 0,
     "note": ""
   },
@@ -1003,8 +1044,8 @@
     "stars": 249,
     "issues": 8,
     "branch": "main",
-    "updated": "2023-05-09T08:30:10.000Z",
-    "commits": 1,
+    "updated": "2023-05-09T08:30:09Z",
+    "commits": 49,
     "status": 0,
     "note": ""
   },
@@ -1044,8 +1085,8 @@
     "stars": 247,
     "issues": 8,
     "branch": "main",
-    "updated": "2024-03-06T16:09:56.000Z",
-    "commits": 1,
+    "updated": "2023-05-13T14:56:04Z",
+    "commits": 81,
     "status": 0,
     "note": ""
   },
@@ -1070,13 +1111,24 @@
     "note": ""
   },
   {
-    "name": "seed travel",
+    "name": "seed_travel",
     "url": "https://github.com/yownas/seed_travel",
-    "description": "Small script for AUTOMATIC1111/stable-diffusion-webui to create ",
+    "description": "Small script for AUTOMATIC1111/stable-diffusion-webui to create images between two seeds",
     "tags": [
       "animation"
     ],
-    "added": "2022-11-09T00:00:00.000Z"
+    "added": "2022-11-09T00:00:00.000Z",
+    "created": "2022-09-18T19:09:05.000Z",
+    "pushed": "2023-06-30T07:03:07.000Z",
+    "long": "yownas/seed_travel",
+    "size": 19413,
+    "stars": 310,
+    "issues": 5,
+    "branch": "main",
+    "updated": "2023-06-30T07:03:07Z",
+    "commits": 126,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "shift-attention",
@@ -1093,8 +1145,8 @@
     "stars": 164,
     "issues": 1,
     "branch": "main",
-    "updated": "2023-12-05T03:58:18.000Z",
-    "commits": 1,
+    "updated": "2023-06-30T07:04:38Z",
+    "commits": 58,
     "status": 0,
     "note": ""
   },
@@ -1113,8 +1165,8 @@
     "stars": 267,
     "issues": 4,
     "branch": "main",
-    "updated": "2024-02-02T09:37:17.000Z",
-    "commits": 1,
+    "updated": "2024-02-02T09:37:13Z",
+    "commits": 71,
     "status": 0,
     "note": ""
   },
@@ -1173,8 +1225,8 @@
     "stars": 332,
     "issues": 27,
     "branch": "main",
-    "updated": "2023-09-14T04:23:07.000Z",
-    "commits": 1,
+    "updated": "2023-09-14T04:23:07Z",
+    "commits": 94,
     "status": 0,
     "note": ""
   },
@@ -1214,8 +1266,8 @@
     "stars": 375,
     "issues": 16,
     "branch": "main",
-    "updated": "2023-03-06T14:11:30.000Z",
-    "commits": 1,
+    "updated": "2023-03-06T14:11:30Z",
+    "commits": 80,
     "status": 0,
     "note": ""
   },
@@ -1235,8 +1287,8 @@
     "stars": 360,
     "issues": 31,
     "branch": "main",
-    "updated": "2023-04-13T04:10:08.000Z",
-    "commits": 1,
+    "updated": "2023-04-13T04:10:08Z",
+    "commits": 36,
     "status": 0,
     "note": ""
   },
@@ -1276,8 +1328,8 @@
     "stars": 51,
     "issues": 0,
     "branch": "master",
-    "updated": "2023-08-12T18:20:45.000Z",
-    "commits": 1,
+    "updated": "2023-08-12T18:20:36Z",
+    "commits": 16,
     "status": 0,
     "note": ""
   },
@@ -1294,11 +1346,11 @@
     "pushed": "2024-07-07T15:48:44.000Z",
     "long": "AUTOMATIC1111/stable-diffusion-webui-pixelization",
     "size": 503,
-    "stars": 633,
+    "stars": 632,
     "issues": 28,
     "branch": "master",
-    "updated": "2024-07-07T15:48:44.000Z",
-    "commits": 1,
+    "updated": "2024-03-31T08:48:11Z",
+    "commits": 15,
     "status": 0,
     "note": ""
   },
@@ -1318,8 +1370,8 @@
     "stars": 198,
     "issues": 6,
     "branch": "main",
-    "updated": "2025-03-17T05:15:38.000Z",
-    "commits": 1,
+    "updated": "2025-03-17T05:15:38Z",
+    "commits": 71,
     "status": 0,
     "note": ""
   },
@@ -1358,19 +1410,30 @@
     "stars": 111,
     "issues": 4,
     "branch": "main",
-    "updated": "2023-12-06T06:18:29.000Z",
-    "commits": 1,
+    "updated": "2023-03-25T14:37:33Z",
+    "commits": 40,
     "status": 0,
     "note": ""
   },
   {
-    "name": "Sonar",
+    "name": "stable-diffusion-webui-sonar",
     "url": "https://github.com/Kahsolt/stable-diffusion-webui-sonar",
-    "description": "Improve the generated image quality, searches for similar (yet e",
+    "description": "Wrapped k-diffuison samplers with tricks to improve the generated image quality (maybe?), extension script for AUTOMATIC1111/stable-diffusion-webui",
     "tags": [
       "manipulations"
     ],
-    "added": "2023-01-12T00:00:00.000Z"
+    "added": "2023-01-12T00:00:00.000Z",
+    "created": "2022-11-10T08:47:25.000Z",
+    "pushed": "2023-10-17T07:00:04.000Z",
+    "long": "Kahsolt/stable-diffusion-webui-sonar",
+    "size": 4422,
+    "stars": 111,
+    "issues": 0,
+    "branch": "main",
+    "updated": "2023-10-17T06:38:02Z",
+    "commits": 24,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "depth-image-io-for-SDWebui",
@@ -1387,8 +1450,8 @@
     "stars": 73,
     "issues": 5,
     "branch": "main",
-    "updated": "2023-02-04T06:57:49.000Z",
-    "commits": 1,
+    "updated": "2023-02-04T06:52:38Z",
+    "commits": 7,
     "status": 0,
     "note": ""
   },
@@ -1407,8 +1470,8 @@
     "stars": 1767,
     "issues": 0,
     "branch": "master",
-    "updated": "2026-12-01T19:04:49.000Z",
-    "commits": 1,
+    "updated": "2026-12-01T19:04:48Z",
+    "commits": 111,
     "status": 0,
     "note": ""
   },
@@ -1427,8 +1490,8 @@
     "stars": 262,
     "issues": 8,
     "branch": "main",
-    "updated": "2024-07-21T17:57:04.000Z",
-    "commits": 1,
+    "updated": "2023-12-13T01:00:15Z",
+    "commits": 94,
     "status": 0,
     "note": ""
   },
@@ -1447,8 +1510,8 @@
     "stars": 184,
     "issues": 7,
     "branch": "main",
-    "updated": "2024-04-04T18:32:36.000Z",
-    "commits": 1,
+    "updated": "2024-03-22T09:23:04Z",
+    "commits": 124,
     "status": 0,
     "note": ""
   },
@@ -1487,20 +1550,30 @@
     "stars": 162,
     "issues": 1,
     "branch": "master",
-    "updated": "2023-11-11T17:40:08.000Z",
-    "commits": 1,
+    "updated": "2023-11-11T17:40:08Z",
+    "commits": 15,
     "status": 0,
     "note": ""
   },
   {
     "name": "sd-webui-controlnet",
     "url": "https://github.com/Mikubill/sd-webui-controlnet",
-    "description": "WebUI extension for ControlNet. Note: (WIP), so don't expect see",
+    "description": "WebUI extension for ControlNet",
     "tags": [
       "manipulations"
     ],
     "added": "2023-02-18T00:00:00.000Z",
-    "status": 2
+    "created": "2023-02-12T16:26:27.000Z",
+    "pushed": "2024-08-12T13:06:00.000Z",
+    "long": "Mikubill/sd-webui-controlnet",
+    "size": 18436,
+    "stars": 17773,
+    "issues": 172,
+    "branch": "main",
+    "updated": "2024-07-25T20:52:52Z",
+    "commits": 1941,
+    "status": 2,
+    "note": ""
   },
   {
     "name": "stable-diffusion-webui-two-shot",
@@ -1517,8 +1590,8 @@
     "stars": 424,
     "issues": 5,
     "branch": "main",
-    "updated": "2023-11-13T19:32:52.000Z",
-    "commits": 1,
+    "updated": "2023-04-02T11:22:41Z",
+    "commits": 46,
     "status": 0,
     "note": ""
   },
@@ -1537,8 +1610,8 @@
     "stars": 159,
     "issues": 27,
     "branch": "main",
-    "updated": "2023-12-22T04:38:58.000Z",
-    "commits": 1,
+    "updated": "2023-07-26T08:58:15Z",
+    "commits": 65,
     "status": 0,
     "note": ""
   },
@@ -1557,8 +1630,8 @@
     "stars": 61,
     "issues": 1,
     "branch": "master",
-    "updated": "2024-05-12T03:16:13.000Z",
-    "commits": 1,
+    "updated": "2024-05-12T03:15:57Z",
+    "commits": 31,
     "status": 0,
     "note": ""
   },
@@ -1598,20 +1671,31 @@
     "stars": 40,
     "issues": 3,
     "branch": "main",
-    "updated": "2024-09-09T21:34:50.000Z",
-    "commits": 1,
+    "updated": "2024-09-09T21:34:50Z",
+    "commits": 14,
     "status": 0,
     "note": ""
   },
   {
-    "name": "e621 Prompt",
+    "name": "sd-webui-e621-prompt",
     "url": "https://github.com/nochnoe/sd-webui-e621-prompt",
-    "description": "Request tags of an image from e621 and convert them into a promp",
+    "description": "Request tags of an image from e621 and convert them into a prompt",
     "tags": [
       "online",
       "prompting"
     ],
-    "added": "2023-06-15T00:00:00.000Z"
+    "added": "2023-06-15T00:00:00.000Z",
+    "created": "2023-06-12T20:55:03.000Z",
+    "pushed": "2024-02-20T09:39:31.000Z",
+    "long": "nochnoe/sd-webui-e621-prompt",
+    "size": 80,
+    "stars": 28,
+    "issues": 0,
+    "branch": "main",
+    "updated": "2024-02-20T09:39:31Z",
+    "commits": 25,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "stable-diffusion-webui-nsfw-censor",
@@ -1628,19 +1712,30 @@
     "stars": 141,
     "issues": 9,
     "branch": "master",
-    "updated": "2023-03-31T19:34:37.000Z",
-    "commits": 1,
+    "updated": "2022-12-10T11:33:46Z",
+    "commits": 2,
     "status": 0,
     "note": ""
   },
   {
-    "name": "Diffusion Defender",
+    "name": "DiffusionDefender",
     "url": "https://github.com/WildBanjos/DiffusionDefender",
-    "description": "Prompt blacklist, find and replace, for semi-private and public ",
+    "description": "An extension for Automatic-1111 webui that adds a blacklist feature for stable diffusion",
     "tags": [
       "script"
     ],
-    "added": "2022-12-20T00:00:00.000Z"
+    "added": "2022-12-20T00:00:00.000Z",
+    "created": "2022-12-13T07:54:23.000Z",
+    "pushed": "2023-05-11T23:08:43.000Z",
+    "long": "WildBanjos/DiffusionDefender",
+    "size": 35,
+    "stars": 29,
+    "issues": 0,
+    "branch": "main",
+    "updated": "2023-05-11T23:08:43Z",
+    "commits": 21,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd_auto_fix",
@@ -1657,8 +1752,8 @@
     "stars": 12,
     "issues": 3,
     "branch": "main",
-    "updated": "2023-01-03T03:00:31.000Z",
-    "commits": 1,
+    "updated": "2023-01-03T03:00:30Z",
+    "commits": 5,
     "status": 0,
     "note": ""
   },
@@ -1677,8 +1772,8 @@
     "stars": 202,
     "issues": 23,
     "branch": "master",
-    "updated": "2023-06-05T17:10:01.000Z",
-    "commits": 1,
+    "updated": "2023-06-05T17:10:00Z",
+    "commits": 45,
     "status": 0,
     "note": ""
   },
@@ -1703,13 +1798,24 @@
     "note": ""
   },
   {
-    "name": "Add image number to grid",
+    "name": "sd_grid_add_image_number",
     "url": "https://github.com/AlUlkesh/sd_grid_add_image_number",
-    "description": "Add the image's number to its picture in the grid.",
+    "description": "Add the image's number to its picture in the grid",
     "tags": [
       "script"
     ],
-    "added": "2023-01-01T00:00:00.000Z"
+    "added": "2023-01-01T00:00:00.000Z",
+    "created": "2023-01-01T09:52:26.000Z",
+    "pushed": "2023-09-08T06:47:03.000Z",
+    "long": "AlUlkesh/sd_grid_add_image_number",
+    "size": 1804,
+    "stars": 26,
+    "issues": 2,
+    "branch": "main",
+    "updated": "2023-09-08T06:46:59Z",
+    "commits": 18,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-multiple-hypernetworks",
@@ -1726,8 +1832,8 @@
     "stars": 95,
     "issues": 4,
     "branch": "main",
-    "updated": "2026-08-09T20:14:02.000Z",
-    "commits": 1,
+    "updated": "2026-08-09T20:14:02Z",
+    "commits": 20,
     "status": 0,
     "note": ""
   },
@@ -1747,8 +1853,8 @@
     "stars": 307,
     "issues": 1,
     "branch": "main",
-    "updated": "2026-03-31T12:10:17.000Z",
-    "commits": 1,
+    "updated": "2026-03-31T12:10:14Z",
+    "commits": 1023,
     "status": 1,
     "note": ""
   },
@@ -1767,8 +1873,8 @@
     "stars": 1753,
     "issues": 52,
     "branch": "",
-    "updated": "2023-10-11T09:04:20.000Z",
-    "commits": 1,
+    "updated": "2023-10-11T09:04:20Z",
+    "commits": 112,
     "status": 2,
     "note": "",
     "long-description": ""
@@ -1789,8 +1895,8 @@
     "stars": 62,
     "issues": 11,
     "branch": "master",
-    "updated": "2024-06-06T08:57:44.000Z",
-    "commits": 1,
+    "updated": "2024-06-06T08:40:36Z",
+    "commits": 84,
     "status": 0,
     "note": ""
   },
@@ -1809,8 +1915,8 @@
     "stars": 20,
     "issues": 5,
     "branch": "main",
-    "updated": "2023-06-12T16:00:35.000Z",
-    "commits": 1,
+    "updated": "2023-06-12T16:00:34Z",
+    "commits": 11,
     "status": 0,
     "note": ""
   },
@@ -1829,8 +1935,8 @@
     "stars": 18,
     "issues": 1,
     "branch": "master",
-    "updated": "2023-03-31T14:38:57.000Z",
-    "commits": 1,
+    "updated": "2023-03-31T14:38:41Z",
+    "commits": 28,
     "status": 0,
     "note": ""
   },
@@ -1849,8 +1955,8 @@
     "stars": 145,
     "issues": 17,
     "branch": "main",
-    "updated": "2023-01-16T21:31:55.000Z",
-    "commits": 1,
+    "updated": "2022-12-11T05:52:39Z",
+    "commits": 21,
     "status": 0,
     "note": ""
   },
@@ -1869,8 +1975,8 @@
     "stars": 80,
     "issues": 0,
     "branch": "main",
-    "updated": "2023-05-21T15:23:51.000Z",
-    "commits": 1,
+    "updated": "2023-05-21T15:23:49Z",
+    "commits": 17,
     "status": 1,
     "note": ""
   },
@@ -1890,8 +1996,8 @@
     "stars": 39,
     "issues": 3,
     "branch": "main",
-    "updated": "2023-09-14T09:35:04.000Z",
-    "commits": 1,
+    "updated": "2023-03-26T13:36:41Z",
+    "commits": 15,
     "status": 0,
     "note": ""
   },
@@ -1932,8 +2038,8 @@
     "stars": 114,
     "issues": 7,
     "branch": "master",
-    "updated": "2023-09-18T12:56:23.000Z",
-    "commits": 1,
+    "updated": "2022-12-11T13:57:13Z",
+    "commits": 5,
     "status": 0,
     "note": ""
   },
@@ -1952,8 +2058,8 @@
     "stars": 108,
     "issues": 2,
     "branch": "master",
-    "updated": "2023-12-30T03:24:55.000Z",
-    "commits": 1,
+    "updated": "2023-12-30T03:24:42Z",
+    "commits": 65,
     "status": 0,
     "note": ""
   },
@@ -1992,29 +2098,51 @@
     "stars": 793,
     "issues": 10,
     "branch": "master",
-    "updated": "2023-12-30T09:00:37.000Z",
-    "commits": 1,
+    "updated": "2023-12-30T09:00:13Z",
+    "commits": 39,
     "status": 0,
     "note": ""
   },
   {
     "name": "CFG-Schedule-for-Automatic1111-SD",
     "url": "https://github.com/guzuligo/CFG-Schedule-for-Automatic1111-SD",
-    "description": "These scripts allow for dynamic CFG control during generation st",
+    "description": "A script for scheduling CFG scale and ETA to change during the denoising steps",
     "tags": [
       "script"
     ],
-    "added": "2023-03-04T00:00:00.000Z"
+    "added": "2023-03-04T00:00:00.000Z",
+    "created": "2022-11-12T13:31:11.000Z",
+    "pushed": "2023-03-09T10:43:02.000Z",
+    "long": "guzuligo/CFG-Schedule-for-Automatic1111-SD",
+    "size": 131,
+    "stars": 41,
+    "issues": 1,
+    "branch": "main",
+    "updated": "2023-03-09T10:43:02Z",
+    "commits": 64,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "ebsynth_utility",
     "url": "https://github.com/s9roll7/ebsynth_utility",
-    "description": "Extension for creating videos using img2img and ebsynth. Output ",
+    "description": "AUTOMATIC1111 UI extension for creating videos using img2img and ebsynth.",
     "tags": [
       "tab",
       "animation"
     ],
-    "added": "2023-03-04T00:00:00.000Z"
+    "added": "2023-03-04T00:00:00.000Z",
+    "created": "2022-12-29T12:10:49.000Z",
+    "pushed": "2023-10-23T01:48:26.000Z",
+    "long": "s9roll7/ebsynth_utility",
+    "size": 58233,
+    "stars": 1269,
+    "issues": 90,
+    "branch": "main",
+    "updated": "2023-10-23T01:48:26Z",
+    "commits": 88,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "a1111-stable-diffusion-webui-vram-estimator",
@@ -2051,19 +2179,30 @@
     "stars": 4987,
     "issues": 125,
     "branch": "main",
-    "updated": "2024-08-07T09:32:25.000Z",
-    "commits": 1,
+    "updated": "2024-08-07T09:32:25Z",
+    "commits": 257,
     "status": 2,
     "note": ""
   },
   {
-    "name": "3D Model&Pose Loader",
+    "name": "sd-3dmodel-loader",
     "url": "https://github.com/jtydhr88/sd-3dmodel-loader",
-    "description": "Load your 3D model/animation inside webui, or edit model pose as",
+    "description": "A custom extension for stable diffusion webui to load local 3D model/animation",
     "tags": [
       "tab"
     ],
-    "added": "2023-03-11T00:00:00.000Z"
+    "added": "2023-03-11T00:00:00.000Z",
+    "created": "2023-03-06T01:39:23.000Z",
+    "pushed": "2023-09-12T01:35:02.000Z",
+    "long": "jtydhr88/sd-3dmodel-loader",
+    "size": 70612,
+    "stars": 248,
+    "issues": 8,
+    "branch": "master",
+    "updated": "2023-09-11T23:58:28Z",
+    "commits": 130,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "corridor-crawler-outpainting",
@@ -2080,8 +2219,8 @@
     "stars": 35,
     "issues": 1,
     "branch": "main",
-    "updated": "2023-03-28T23:58:24.000Z",
-    "commits": 1,
+    "updated": "2023-03-28T23:58:24Z",
+    "commits": 16,
     "status": 0,
     "note": ""
   },
@@ -2100,8 +2239,8 @@
     "stars": 179,
     "issues": 4,
     "branch": "main",
-    "updated": "2023-10-22T18:54:07.000Z",
-    "commits": 1,
+    "updated": "2023-10-22T18:54:07Z",
+    "commits": 85,
     "status": 0,
     "note": ""
   },
@@ -2138,23 +2277,34 @@
     "pushed": "2024-04-14T16:08:42.000Z",
     "long": "AUTOMATIC1111/stable-diffusion-webui-rembg",
     "size": 1029,
-    "stars": 1366,
+    "stars": 1365,
     "issues": 40,
     "branch": "master",
-    "updated": "2024-04-14T16:08:42.000Z",
-    "commits": 1,
+    "updated": "2023-12-30T13:04:03Z",
+    "commits": 16,
     "status": 0,
     "note": ""
   },
   {
     "name": "sd-webui-tunnels",
     "url": "https://github.com/Bing-su/sd-webui-tunnels",
-    "description": "Add alternatives to the default tunneling methods. (including cl",
+    "description": "Tunneling extension for automatic1111 sd-webui",
     "tags": [
       "script",
       "online"
     ],
-    "added": "2023-03-13T00:00:00.000Z"
+    "added": "2023-03-13T00:00:00.000Z",
+    "created": "2023-02-09T13:18:45.000Z",
+    "pushed": "2024-03-13T00:47:23.000Z",
+    "long": "Bing-su/sd-webui-tunnels",
+    "size": 15,
+    "stars": 87,
+    "issues": 7,
+    "branch": "main",
+    "updated": "2023-05-10T12:08:31Z",
+    "commits": 23,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-3d-open-pose-editor",
@@ -2171,8 +2321,8 @@
     "stars": 801,
     "issues": 74,
     "branch": "main",
-    "updated": "2023-06-18T10:58:33.000Z",
-    "commits": 1,
+    "updated": "2023-04-15T13:21:06Z",
+    "commits": 206,
     "status": 0,
     "note": ""
   },
@@ -2191,8 +2341,8 @@
     "stars": 59,
     "issues": 2,
     "branch": "main",
-    "updated": "2025-08-27T03:19:22.000Z",
-    "commits": 1,
+    "updated": "2025-08-27T03:19:20Z",
+    "commits": 315,
     "status": 0,
     "note": ""
   },
@@ -2211,8 +2361,8 @@
     "stars": 337,
     "issues": 4,
     "branch": "main",
-    "updated": "2025-12-28T21:05:43.000Z",
-    "commits": 1,
+    "updated": "2025-12-28T21:05:43Z",
+    "commits": 88,
     "status": 0,
     "note": ""
   },
@@ -2232,21 +2382,32 @@
     "stars": 1316,
     "issues": 46,
     "branch": "main",
-    "updated": "2024-07-14T07:14:03.000Z",
-    "commits": 1,
+    "updated": "2024-01-11T07:49:56Z",
+    "commits": 511,
     "status": 0,
     "note": ""
   },
   {
-    "name": "Aspect Ratio Helper",
+    "name": "sd-webui-aspect-ratio-helper",
     "url": "https://github.com/thomasasfk/sd-webui-aspect-ratio-helper",
-    "description": "Easily scale dimensions while retaining the same aspect ratio.",
+    "description": "Simple extension to easily maintain aspect ratio while changing dimensions.  Install via the extensions tab on the AUTOMATIC1111 webui.",
     "tags": [
       "script",
       "dropdown",
       "UI related"
     ],
-    "added": "2023-03-20T00:00:00.000Z"
+    "added": "2023-03-20T00:00:00.000Z",
+    "created": "2023-03-20T03:11:58.000Z",
+    "pushed": "2025-02-20T15:03:32.000Z",
+    "long": "thomasasfk/sd-webui-aspect-ratio-helper",
+    "size": 405,
+    "stars": 433,
+    "issues": 17,
+    "branch": "main",
+    "updated": "2025-02-20T15:03:31Z",
+    "commits": 47,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "canvas-zoom",
@@ -2263,8 +2424,8 @@
     "stars": 359,
     "issues": 5,
     "branch": "main",
-    "updated": "2024-09-06T08:19:10.000Z",
-    "commits": 1,
+    "updated": "2024-08-13T12:02:30Z",
+    "commits": 309,
     "status": 0,
     "note": ""
   },
@@ -2303,8 +2464,8 @@
     "stars": 34,
     "issues": 4,
     "branch": "main",
-    "updated": "2023-05-30T07:04:11.000Z",
-    "commits": 1,
+    "updated": "2023-05-30T07:04:06Z",
+    "commits": 26,
     "status": 0,
     "note": ""
   },
@@ -2344,8 +2505,8 @@
     "stars": 148,
     "issues": 6,
     "branch": "main",
-    "updated": "2023-04-15T04:28:34.000Z",
-    "commits": 1,
+    "updated": "2023-04-15T04:28:34Z",
+    "commits": 57,
     "status": 0,
     "note": ""
   },
@@ -2372,14 +2533,25 @@
     "note": ""
   },
   {
-    "name": "Discord - Dynamic Rich Presence",
+    "name": "sd-discord-rich_presence",
     "url": "https://github.com/davehornik/sd-discord-rich_presence",
-    "description": "Will show your current sd model selected. Also showing if you ar",
+    "description": "Discord Rich Presence  for AUTOMATIC1111's Stable Diffusion WebUI",
     "tags": [
       "online",
       "script"
     ],
-    "added": "2023-04-04T00:00:00.000Z"
+    "added": "2023-04-04T00:00:00.000Z",
+    "created": "2023-03-31T23:41:23.000Z",
+    "pushed": "2024-10-27T18:03:09.000Z",
+    "long": "davehornik/sd-discord-rich_presence",
+    "size": 269,
+    "stars": 23,
+    "issues": 1,
+    "branch": "master",
+    "updated": "2024-10-27T18:03:09Z",
+    "commits": 34,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "PBRemTools",
@@ -2397,8 +2569,8 @@
     "stars": 370,
     "issues": 24,
     "branch": "main",
-    "updated": "2024-11-04T06:05:07.000Z",
-    "commits": 1,
+    "updated": "2024-11-04T06:05:07Z",
+    "commits": 81,
     "status": 0,
     "note": ""
   },
@@ -2438,20 +2610,31 @@
     "stars": 158,
     "issues": 6,
     "branch": "master",
-    "updated": "2025-12-03T18:33:03.000Z",
-    "commits": 1,
+    "updated": "2025-12-03T18:33:03Z",
+    "commits": 28,
     "status": 0,
     "note": ""
   },
   {
-    "name": "Infinite Zoom",
+    "name": "infinite-zoom-automatic1111-webui",
     "url": "https://github.com/v8hid/infinite-zoom-automatic1111-webui",
-    "description": "allows users to create infinite zoom effect videos using stable ",
+    "description": "infinite zoom effect extension for AUTOMATIC1111's webui - stable diffusion ",
     "tags": [
       "tab",
       "animation"
     ],
-    "added": "2023-04-13T00:00:00.000Z"
+    "added": "2023-04-13T00:00:00.000Z",
+    "created": "2023-03-23T09:19:22.000Z",
+    "pushed": "2026-02-08T05:45:36.000Z",
+    "long": "v8hid/infinite-zoom-automatic1111-webui",
+    "size": 1658,
+    "stars": 671,
+    "issues": 16,
+    "branch": "main",
+    "updated": "2024-05-17T11:39:23Z",
+    "commits": 161,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "stable-diffusion-webui-eyemask",
@@ -2470,8 +2653,8 @@
     "stars": 59,
     "issues": 2,
     "branch": "master",
-    "updated": "2025-11-23T19:45:05.000Z",
-    "commits": 1,
+    "updated": "2025-11-23T19:45:05Z",
+    "commits": 40,
     "status": 0,
     "note": ""
   },
@@ -2649,8 +2832,8 @@
     "stars": 102,
     "issues": 17,
     "branch": "main",
-    "updated": "2023-09-02T11:06:03.000Z",
-    "commits": 1,
+    "updated": "2023-05-30T15:07:37Z",
+    "commits": 16,
     "status": 0,
     "note": ""
   },
@@ -2670,8 +2853,8 @@
     "stars": 821,
     "issues": 90,
     "branch": "main",
-    "updated": "2026-04-01T22:00:50.000Z",
-    "commits": 1,
+    "updated": "2026-04-01T22:00:50Z",
+    "commits": 124,
     "status": 0,
     "note": ""
   },
@@ -2691,8 +2874,8 @@
     "stars": 527,
     "issues": 7,
     "branch": "master",
-    "updated": "2024-05-12T04:20:22.000Z",
-    "commits": 1,
+    "updated": "2024-05-12T04:20:22Z",
+    "commits": 45,
     "status": 0,
     "note": ""
   },
@@ -2755,8 +2938,8 @@
     "stars": 4808,
     "issues": 2,
     "branch": "",
-    "updated": "2026-12-07T23:29:35.000Z",
-    "commits": 1,
+    "updated": "2026-02-05T13:43:40Z",
+    "commits": 696,
     "status": 1,
     "note": "",
     "long-description": ""
@@ -2776,8 +2959,8 @@
     "stars": 22,
     "issues": 0,
     "branch": "master",
-    "updated": "2023-05-21T01:06:20.000Z",
-    "commits": 1,
+    "updated": "2023-05-21T01:06:18Z",
+    "commits": 50,
     "status": 0,
     "note": ""
   },
@@ -2797,8 +2980,8 @@
     "stars": 1066,
     "issues": 4,
     "branch": "",
-    "updated": "2025-07-20T12:15:47.000Z",
-    "commits": 1,
+    "updated": "2025-07-20T12:15:47Z",
+    "commits": 565,
     "status": 1,
     "note": "",
     "long-description": ""
@@ -2821,20 +3004,31 @@
     "stars": 309,
     "issues": 52,
     "branch": "main",
-    "updated": "2024-08-15T08:37:01.000Z",
-    "commits": 1,
+    "updated": "2024-08-15T08:01:08Z",
+    "commits": 215,
     "status": 0,
     "note": ""
   },
   {
-    "name": "miniPaint",
+    "name": "a1111-mini-paint",
     "url": "https://github.com/0Tick/a1111-mini-paint",
-    "description": "The miniPaint extension allows for better image editing capabili",
+    "description": "Image editor for the AUTOMATIC1111 stable-diffusion-webui",
     "tags": [
       "tab",
       "editing"
     ],
-    "added": "2023-05-16T00:00:00.000Z"
+    "added": "2023-05-16T00:00:00.000Z",
+    "created": "2023-05-16T20:45:42.000Z",
+    "pushed": "2026-02-14T04:09:44.000Z",
+    "long": "0Tick/a1111-mini-paint",
+    "size": 7374,
+    "stars": 123,
+    "issues": 5,
+    "branch": "main",
+    "updated": "2025-11-04T17:07:49Z",
+    "commits": 30,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-stablesr",
@@ -2851,8 +3045,8 @@
     "stars": 1083,
     "issues": 37,
     "branch": "master",
-    "updated": "2024-08-06T04:42:44.000Z",
-    "commits": 1,
+    "updated": "2024-08-06T04:42:44Z",
+    "commits": 21,
     "status": 0,
     "note": ""
   },
@@ -2873,8 +3067,8 @@
     "stars": 49,
     "issues": 0,
     "branch": "master",
-    "updated": "2024-01-24T05:26:08.000Z",
-    "commits": 1,
+    "updated": "2024-01-24T05:23:22Z",
+    "commits": 25,
     "status": 0,
     "note": ""
   },
@@ -2893,29 +3087,51 @@
     "stars": 182,
     "issues": 3,
     "branch": "master",
-    "updated": "2025-02-24T05:58:42.000Z",
-    "commits": 1,
+    "updated": "2024-10-27T02:46:01Z",
+    "commits": 248,
     "status": 0,
     "note": ""
   },
   {
-    "name": "StableStudio Adapter",
+    "name": "sd-webui-StableStudio",
     "url": "https://github.com/jtydhr88/sd-webui-StableStudio",
-    "description": "A custom extension for webui to extend rest APIs to do some loca",
+    "description": "A custom extension for AUTOMATIC1111/stable-diffusion-webui to extend rest APIs to do some local operations, using in StableStudio.",
     "tags": [
       "script"
     ],
-    "added": "2023-05-24T00:00:00.000Z"
+    "added": "2023-05-24T00:00:00.000Z",
+    "created": "2023-05-21T17:22:23.000Z",
+    "pushed": "2023-05-24T16:51:44.000Z",
+    "long": "jtydhr88/sd-webui-StableStudio",
+    "size": 43,
+    "stars": 49,
+    "issues": 0,
+    "branch": "master",
+    "updated": "2023-05-24T16:51:42Z",
+    "commits": 5,
+    "status": 0,
+    "note": ""
   },
   {
-    "name": "Quick Tab Switch",
+    "name": "a1111-sd-webui-quickswitch",
     "url": "https://github.com/AJpon/a1111-sd-webui-quickswitch",
-    "description": "Simple tab switcher for Stable Diffusion WebUI. From now on, no ",
+    "description": "tab switcher for Stable Diffusion WebUI",
     "tags": [
       "script",
       "UI related"
     ],
-    "added": "2023-05-26T00:00:00.000Z"
+    "added": "2023-05-26T00:00:00.000Z",
+    "created": "2023-05-13T22:28:36.000Z",
+    "pushed": "2023-06-21T18:59:36.000Z",
+    "long": "AJpon/a1111-sd-webui-quickswitch",
+    "size": 7,
+    "stars": 10,
+    "issues": 1,
+    "branch": "master",
+    "updated": "2023-05-30T23:23:23Z",
+    "commits": 5,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-lua",
@@ -2955,8 +3171,8 @@
     "stars": 50,
     "issues": 12,
     "branch": "main",
-    "updated": "2024-04-03T12:45:24.000Z",
-    "commits": 1,
+    "updated": "2024-04-03T12:43:29Z",
+    "commits": 95,
     "status": 0,
     "note": ""
   },
@@ -2977,8 +3193,8 @@
     "stars": 87,
     "issues": 8,
     "branch": "main",
-    "updated": "2023-12-07T04:14:47.000Z",
-    "commits": 1,
+    "updated": "2023-12-07T04:14:43Z",
+    "commits": 198,
     "status": 0,
     "note": ""
   },
@@ -2999,8 +3215,8 @@
     "stars": 19,
     "issues": 2,
     "branch": "main",
-    "updated": "2023-10-21T16:35:05.000Z",
-    "commits": 1,
+    "updated": "2023-09-23T10:42:20Z",
+    "commits": 56,
     "status": 0,
     "note": ""
   },
@@ -3019,10 +3235,10 @@
     "long": "Uminosachi/sd-webui-inpaint-anything",
     "size": 3606,
     "stars": 1295,
-    "issues": 83,
+    "issues": 84,
     "branch": "main",
-    "updated": "2024-12-28T02:28:26.000Z",
-    "commits": 1,
+    "updated": "2024-12-27T10:04:52Z",
+    "commits": 378,
     "status": 0,
     "note": ""
   },
@@ -3042,8 +3258,8 @@
     "stars": 47,
     "issues": 0,
     "branch": "master",
-    "updated": "2024-04-24T01:17:20.000Z",
-    "commits": 1,
+    "updated": "2024-04-24T01:17:12Z",
+    "commits": 51,
     "status": 0,
     "note": ""
   },
@@ -3056,10 +3272,18 @@
       "manipulations"
     ],
     "added": "2023-06-09T00:00:00.000Z",
-    "long-description": "",
-    "note": "Use ReActor or FaceSwapLab instead",
+    "created": "2023-06-17T22:53:22.000Z",
+    "pushed": "2026-03-13T09:30:18.000Z",
+    "long": "s0md3v/roop",
+    "size": 691,
+    "stars": 3548,
+    "issues": 139,
     "branch": "",
-    "status": 5
+    "updated": "2026-03-13T09:30:10Z",
+    "commits": 37,
+    "status": 5,
+    "note": "Use ReActor or FaceSwapLab instead",
+    "long-description": ""
   },
   {
     "name": "sd-webui-color-enhance",
@@ -3108,8 +3332,8 @@
     "stars": 106,
     "issues": 20,
     "branch": "main",
-    "updated": "2023-11-04T17:35:35.000Z",
-    "commits": 1,
+    "updated": "2023-11-04T17:34:31Z",
+    "commits": 30,
     "status": 0,
     "note": ""
   },
@@ -3130,8 +3354,8 @@
     "stars": 211,
     "issues": 5,
     "branch": "master",
-    "updated": "2024-01-20T17:50:59.000Z",
-    "commits": 1,
+    "updated": "2023-06-28T09:45:44Z",
+    "commits": 5,
     "status": 0,
     "note": ""
   },
@@ -3180,12 +3404,23 @@
   {
     "name": "IF_prompt_MKR",
     "url": "https://github.com/if-ai/IF_prompt_MKR",
-    "description": "Creates prompts using a local LlMs via Oobabooga text webUI API",
+    "description": "An A1111 extension to let the AI make prompts for SD using Oobabooga",
     "tags": [
       "script",
       "prompting"
     ],
-    "added": "2023-06-30T00:00:00.000Z"
+    "added": "2023-06-30T00:00:00.000Z",
+    "created": "2023-06-05T07:47:20.000Z",
+    "pushed": "2024-02-24T14:29:02.000Z",
+    "long": "if-ai/IF_prompt_MKR",
+    "size": 13680,
+    "stars": 107,
+    "issues": 3,
+    "branch": "main",
+    "updated": "2024-02-24T14:29:02Z",
+    "commits": 98,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-3d-editor",
@@ -3202,19 +3437,30 @@
     "stars": 144,
     "issues": 11,
     "branch": "master",
-    "updated": "2023-07-31T00:06:25.000Z",
-    "commits": 1,
+    "updated": "2023-07-31T00:06:22Z",
+    "commits": 12,
     "status": 0,
     "note": ""
   },
   {
-    "name": "Aspect Ratio selector plus",
+    "name": "--sd-webui-ar-plus",
     "url": "https://github.com/LEv145/--sd-webui-ar-plus",
-    "description": "Fork of Aspect Ratio selector with new features and logic for as",
+    "description": "Select img aspect ratio from presets in sd-webui",
     "tags": [
       "UI related"
     ],
-    "added": "2023-06-30T00:00:00.000Z"
+    "added": "2023-06-30T00:00:00.000Z",
+    "created": "2023-06-29T16:37:47.000Z",
+    "pushed": "2024-08-22T18:28:29.000Z",
+    "long": "LEv145/--sd-webui-ar-plus",
+    "size": 74,
+    "stars": 61,
+    "issues": 8,
+    "branch": "main",
+    "updated": "2024-08-22T18:28:29Z",
+    "commits": 107,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd_delete_button",
@@ -3253,8 +3499,8 @@
     "stars": 672,
     "issues": 3,
     "branch": "main",
-    "updated": "2023-07-20T01:54:04.000Z",
-    "commits": 1,
+    "updated": "2023-07-20T01:53:20Z",
+    "commits": 6,
     "status": 0,
     "note": ""
   },
@@ -3271,11 +3517,11 @@
     "pushed": "2024-06-26T12:51:53.000Z",
     "long": "OpenTalker/SadTalker",
     "size": 94371,
-    "stars": 14240,
+    "stars": 14243,
     "issues": 678,
     "branch": "",
-    "updated": "2024-06-26T12:51:53.000Z",
-    "commits": 1,
+    "updated": "2023-10-10T16:10:21Z",
+    "commits": 289,
     "status": 5,
     "note": "",
     "long-description": ""
@@ -3292,11 +3538,11 @@
     "pushed": "2024-04-22T18:44:01.000Z",
     "long": "AbdullahAlfaraj/Auto-Photoshop-StableDiffusion-Plugin",
     "size": 20480,
-    "stars": 7312,
+    "stars": 7311,
     "issues": 230,
     "branch": "master",
-    "updated": "2024-04-22T18:44:01.000Z",
-    "commits": 1,
+    "updated": "2023-12-09T13:58:35Z",
+    "commits": 1369,
     "status": 0,
     "note": ""
   },
@@ -3316,8 +3562,8 @@
     "stars": 152,
     "issues": 35,
     "branch": "main",
-    "updated": "2024-06-19T11:29:36.000Z",
-    "commits": 1,
+    "updated": "2024-06-19T11:29:01Z",
+    "commits": 247,
     "status": 0,
     "note": ""
   },
@@ -3337,8 +3583,8 @@
     "stars": 685,
     "issues": 45,
     "branch": "master",
-    "updated": "2024-05-14T05:35:22.000Z",
-    "commits": 1,
+    "updated": "2023-11-04T11:58:30Z",
+    "commits": 358,
     "status": 0,
     "note": ""
   },
@@ -3358,8 +3604,8 @@
     "stars": 178,
     "issues": 1,
     "branch": "main",
-    "updated": "2023-06-23T21:42:23.000Z",
-    "commits": 1,
+    "updated": "2023-06-23T21:42:22Z",
+    "commits": 33,
     "status": 0,
     "note": ""
   },
@@ -3378,8 +3624,8 @@
     "stars": 47,
     "issues": 2,
     "branch": "main",
-    "updated": "2023-10-07T01:39:15.000Z",
-    "commits": 1,
+    "updated": "2023-09-26T01:52:56Z",
+    "commits": 38,
     "status": 0,
     "note": ""
   },
@@ -3401,19 +3647,30 @@
     "stars": 532,
     "issues": 34,
     "branch": "main",
-    "updated": "2024-02-01T12:17:43.000Z",
-    "commits": 1,
+    "updated": "2024-02-01T12:17:42Z",
+    "commits": 174,
     "status": 0,
     "note": ""
   },
   {
-    "name": "GPU temperature protection",
+    "name": "stable-diffusion-webui-GPU-temperature-protection",
     "url": "https://github.com/w-e-w/stable-diffusion-webui-GPU-temperature-protection",
-    "description": "Pause image generation when GPU is to hot, suppots NVIDIA & AMD ",
+    "description": "Pause image generation when GPU temperature exceeds threshold",
     "tags": [
       "script"
     ],
-    "added": "2023-07-14T00:00:00.000Z"
+    "added": "2023-07-14T00:00:00.000Z",
+    "created": "2023-07-14T12:20:09.000Z",
+    "pushed": "2025-05-19T05:03:14.000Z",
+    "long": "w-e-w/stable-diffusion-webui-GPU-temperature-protection",
+    "size": 44,
+    "stars": 36,
+    "issues": 1,
+    "branch": "main",
+    "updated": "2024-05-19T14:44:03Z",
+    "commits": 37,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "stable-diffusion-webui-zoomimage",
@@ -3451,8 +3708,8 @@
     "stars": 18,
     "issues": 0,
     "branch": "main",
-    "updated": "2024-09-16T21:18:36.000Z",
-    "commits": 1,
+    "updated": "2024-09-16T21:18:36Z",
+    "commits": 23,
     "status": 0,
     "note": ""
   },
@@ -3471,19 +3728,30 @@
     "stars": 76,
     "issues": 2,
     "branch": "main",
-    "updated": "2023-07-17T21:55:35.000Z",
-    "commits": 1,
+    "updated": "2023-07-17T21:55:32Z",
+    "commits": 74,
     "status": 0,
     "note": ""
   },
   {
     "name": "sd-history-slider",
     "url": "https://github.com/LucasMali/sd-history-slider",
-    "description": "A slider change the prompt based on the history of what was used",
+    "description": "History Slider for Automatic 1111 SD to reverse the prompts.",
     "tags": [
       "UI related"
     ],
-    "added": "2023-07-18T00:00:00.000Z"
+    "added": "2023-07-18T00:00:00.000Z",
+    "created": "2023-07-16T00:56:47.000Z",
+    "pushed": "2023-07-18T20:31:04.000Z",
+    "long": "LucasMali/sd-history-slider",
+    "size": 4798,
+    "stars": 19,
+    "issues": 6,
+    "branch": "main",
+    "updated": "2023-07-18T16:28:03Z",
+    "commits": 11,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "prompts-filter",
@@ -3500,8 +3768,8 @@
     "stars": 10,
     "issues": 0,
     "branch": "master",
-    "updated": "2024-06-28T03:49:43.000Z",
-    "commits": 1,
+    "updated": "2024-06-28T03:49:36Z",
+    "commits": 21,
     "status": 0,
     "note": ""
   },
@@ -3521,8 +3789,8 @@
     "stars": 3414,
     "issues": 65,
     "branch": "master",
-    "updated": "2024-09-22T00:17:59.000Z",
-    "commits": 1,
+    "updated": "2024-09-22T00:17:56Z",
+    "commits": 212,
     "status": 2,
     "note": ""
   },
@@ -3541,8 +3809,8 @@
     "stars": 24,
     "issues": 2,
     "branch": "main",
-    "updated": "2023-10-11T03:41:18.000Z",
-    "commits": 1,
+    "updated": "2023-08-21T07:30:47Z",
+    "commits": 33,
     "status": 0,
     "note": ""
   },
@@ -3561,8 +3829,8 @@
     "stars": 131,
     "issues": 12,
     "branch": "master",
-    "updated": "2023-08-14T12:59:25.000Z",
-    "commits": 1,
+    "updated": "2023-08-14T12:58:00Z",
+    "commits": 71,
     "status": 0,
     "note": ""
   },
@@ -3581,8 +3849,8 @@
     "stars": 42,
     "issues": 1,
     "branch": "main",
-    "updated": "2023-07-29T02:57:05.000Z",
-    "commits": 1,
+    "updated": "2023-07-29T02:57:05Z",
+    "commits": 9,
     "status": 0,
     "note": ""
   },
@@ -3602,8 +3870,8 @@
     "stars": 818,
     "issues": 61,
     "branch": "main",
-    "updated": "2024-08-18T16:22:48.000Z",
-    "commits": 1,
+    "updated": "2023-09-10T14:06:47Z",
+    "commits": 70,
     "status": 0,
     "note": ""
   },
@@ -3622,8 +3890,8 @@
     "stars": 475,
     "issues": 29,
     "branch": "",
-    "updated": "2024-07-25T13:01:17.000Z",
-    "commits": 1,
+    "updated": "2024-01-17T21:41:01Z",
+    "commits": 18,
     "status": 1,
     "note": "",
     "long-description": ""
@@ -3640,11 +3908,11 @@
     "pushed": "2024-05-04T05:17:26.000Z",
     "long": "thisjam/sd-webui-oldsix-prompt",
     "size": 8181,
-    "stars": 1961,
+    "stars": 1960,
     "issues": 19,
     "branch": "main",
-    "updated": "2024-05-04T05:17:26.000Z",
-    "commits": 1,
+    "updated": "2024-05-04T05:17:19Z",
+    "commits": 86,
     "status": 0,
     "note": ""
   },
@@ -3685,8 +3953,8 @@
     "stars": 155,
     "issues": 16,
     "branch": "main",
-    "updated": "2023-08-12T18:07:58.000Z",
-    "commits": 1,
+    "updated": "2023-08-12T18:07:55Z",
+    "commits": 39,
     "status": 0,
     "note": ""
   },
@@ -3708,32 +3976,54 @@
     "stars": 691,
     "issues": 26,
     "branch": "main",
-    "updated": "2024-07-19T13:16:30.000Z",
-    "commits": 1,
+    "updated": "2024-03-20T06:56:21Z",
+    "commits": 97,
     "status": 0,
     "note": ""
   },
   {
     "name": "sd-wav2lip-uhq",
     "url": "https://github.com/numz/sd-wav2lip-uhq",
-    "description": "All-in-one solution for creating high-quality lip-sync videos ba",
+    "description": "Wav2Lip UHQ extension for Automatic1111",
     "tags": [
       "tab",
       "editing",
       "animation",
       "ads"
     ],
-    "added": "2023-08-04T00:00:00.000Z"
+    "added": "2023-08-04T00:00:00.000Z",
+    "created": "2023-08-03T12:37:16.000Z",
+    "pushed": "2024-06-14T14:30:03.000Z",
+    "long": "numz/sd-wav2lip-uhq",
+    "size": 1069,
+    "stars": 1422,
+    "issues": 70,
+    "branch": "main",
+    "updated": "2024-01-22T19:04:29Z",
+    "commits": 61,
+    "status": 0,
+    "note": ""
   },
   {
-    "name": "Controlnet Fastload",
+    "name": "sd-webui-controlnet-fastload",
     "url": "https://github.com/pk5ls20/sd-webui-controlnet-fastload",
-    "description": "Save and load controlnet parameters",
+    "description": "Save parameters in the Controlnet plugin easily | 轻松保存Controlnet插件参数",
     "tags": [
       "script",
       "manipulations"
     ],
-    "added": "2023-08-07T00:00:00.000Z"
+    "added": "2023-08-07T00:00:00.000Z",
+    "created": "2023-08-07T01:37:32.000Z",
+    "pushed": "2023-09-18T05:06:30.000Z",
+    "long": "pk5ls20/sd-webui-controlnet-fastload",
+    "size": 1226,
+    "stars": 36,
+    "issues": 0,
+    "branch": "main",
+    "updated": "2023-09-17T07:02:00Z",
+    "commits": 13,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-loractl",
@@ -3772,19 +4062,30 @@
     "stars": 481,
     "issues": 37,
     "branch": "master",
-    "updated": "2024-08-03T12:25:23.000Z",
-    "commits": 1,
+    "updated": "2024-08-03T12:25:22Z",
+    "commits": 20,
     "status": 0,
     "note": ""
   },
   {
-    "name": "SD Ratio Lock",
+    "name": "sd-ratio-lock",
     "url": "https://github.com/bit9labs/sd-ratio-lock",
     "description": "Locks image aspect ratio",
     "tags": [
       "UI related"
     ],
-    "added": "2023-08-09T00:00:00.000Z"
+    "added": "2023-08-09T00:00:00.000Z",
+    "created": "2023-07-25T19:16:22.000Z",
+    "pushed": "2023-08-09T15:26:05.000Z",
+    "long": "bit9labs/sd-ratio-lock",
+    "size": 46,
+    "stars": 16,
+    "issues": 1,
+    "branch": "master",
+    "updated": "2023-08-09T15:26:05Z",
+    "commits": 8,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-chatgpt",
@@ -3802,8 +4103,8 @@
     "stars": 42,
     "issues": 9,
     "branch": "main",
-    "updated": "2025-03-19T04:43:07.000Z",
-    "commits": 1,
+    "updated": "2025-03-19T04:42:55Z",
+    "commits": 89,
     "status": 0,
     "note": ""
   },
@@ -3824,8 +4125,8 @@
     "stars": 9,
     "issues": 2,
     "branch": "main",
-    "updated": "2023-08-16T07:27:17.000Z",
-    "commits": 1,
+    "updated": "2023-08-16T07:27:15Z",
+    "commits": 20,
     "status": 0,
     "note": ""
   },
@@ -3854,8 +4155,8 @@
     "stars": 193,
     "issues": 0,
     "branch": "main",
-    "updated": "2025-12-30T08:50:04.000Z",
-    "commits": 1,
+    "updated": "2025-12-30T07:28:05Z",
+    "commits": 73,
     "status": 0,
     "note": ""
   },
@@ -3917,8 +4218,8 @@
     "stars": 406,
     "issues": 2,
     "branch": "main",
-    "updated": "2024-03-21T20:15:55.000Z",
-    "commits": 1,
+    "updated": "2024-03-09T17:26:54Z",
+    "commits": 80,
     "status": 0,
     "note": ""
   },
@@ -3945,12 +4246,23 @@
   {
     "name": "sd-webui-discord-ex",
     "url": "https://github.com/SpenserCai/sd-webui-discord-ex",
-    "description": "Supports distributed deployment of SD node's Stable Diffusion We",
+    "description": "This is an extension of SD-WEBUI-DISCORD on the Stable Diffusion WebUI, which supports distributed deployment of SD node's Stable Diffusion WebUi Discord robots. The command usage on Discord can refer",
     "tags": [
       "online",
       "tab"
     ],
-    "added": "2023-08-24T00:00:00.000Z"
+    "added": "2023-08-24T00:00:00.000Z",
+    "created": "2023-08-23T16:06:33.000Z",
+    "pushed": "2023-10-08T04:45:17.000Z",
+    "long": "SpenserCai/sd-webui-discord-ex",
+    "size": 336,
+    "stars": 24,
+    "issues": 3,
+    "branch": "main",
+    "updated": "2023-10-08T04:45:16Z",
+    "commits": 80,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-civitai-browser-plus",
@@ -3969,8 +4281,8 @@
     "stars": 379,
     "issues": 35,
     "branch": "main",
-    "updated": "2025-07-09T22:26:46.000Z",
-    "commits": 1,
+    "updated": "2025-07-09T22:26:46Z",
+    "commits": 363,
     "status": 0,
     "note": ""
   },
@@ -3989,22 +4301,33 @@
     "stars": 25,
     "issues": 2,
     "branch": "main",
-    "updated": "2025-01-04T22:29:16.000Z",
-    "commits": 1,
+    "updated": "2025-01-04T22:29:16Z",
+    "commits": 74,
     "status": 0,
     "note": ""
   },
   {
-    "name": "SD Masonry Gallery",
+    "name": "sd-masonry",
     "url": "https://github.com/bit9labs/sd-masonry",
-    "description": "An images tab to display local images in a compact masonry galle",
+    "description": "An images tab to display local images in a compact masonry gallery.",
     "tags": [
       "script",
       "tab",
       "UI related",
       "online"
     ],
-    "added": "2023-09-05T00:00:00.000Z"
+    "added": "2023-09-05T00:00:00.000Z",
+    "created": "2023-07-21T03:10:46.000Z",
+    "pushed": "2024-11-18T18:10:16.000Z",
+    "long": "bit9labs/sd-masonry",
+    "size": 6974,
+    "stars": 10,
+    "issues": 5,
+    "branch": "master",
+    "updated": "2024-11-18T18:10:16Z",
+    "commits": 14,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-depth-lib",
@@ -4021,8 +4344,8 @@
     "stars": 53,
     "issues": 1,
     "branch": "main",
-    "updated": "2023-11-29T22:55:47.000Z",
-    "commits": 1,
+    "updated": "2023-11-29T22:55:41Z",
+    "commits": 32,
     "status": 0,
     "note": ""
   },
@@ -4049,9 +4372,9 @@
     "note": ""
   },
   {
-    "name": "Scenario loader",
+    "name": "sd-webui-sc-loader",
     "url": "https://github.com/Chaest/sd-webui-sc-loader",
-    "description": "A series of tool to make it easier to create images.",
+    "description": "Scenario loader for stable diffusion webui A1111",
     "tags": [
       "script",
       "tab",
@@ -4060,7 +4383,18 @@
       "prompting",
       "extras"
     ],
-    "added": "2023-09-09T00:00:00.000Z"
+    "added": "2023-09-09T00:00:00.000Z",
+    "created": "2023-07-31T08:51:37.000Z",
+    "pushed": "2024-05-03T21:25:35.000Z",
+    "long": "Chaest/sd-webui-sc-loader",
+    "size": 3692,
+    "stars": 41,
+    "issues": 0,
+    "branch": "master",
+    "updated": "2024-03-21T05:03:40Z",
+    "commits": 47,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "PromptsBrowser",
@@ -4078,20 +4412,31 @@
     "stars": 47,
     "issues": 13,
     "branch": "main",
-    "updated": "2026-05-24T10:32:30.000Z",
-    "commits": 1,
+    "updated": "2026-05-24T10:32:30Z",
+    "commits": 222,
     "status": 0,
     "note": ""
   },
   {
-    "name": "Model Mixer",
+    "name": "sd-webui-model-mixer",
     "url": "https://github.com/wkpark/sd-webui-model-mixer",
-    "description": "Checkpoint Model Mixer/Merger extension - merges models without ",
+    "description": "Checkpoint model mixer/merger extension",
     "tags": [
       "models",
       "manipulations"
     ],
-    "added": "2023-09-16T00:00:00.000Z"
+    "added": "2023-09-16T00:00:00.000Z",
+    "created": "2023-08-28T13:12:51.000Z",
+    "pushed": "2025-02-01T12:09:33.000Z",
+    "long": "wkpark/sd-webui-model-mixer",
+    "size": 4897,
+    "stars": 115,
+    "issues": 25,
+    "branch": "master",
+    "updated": "2025-01-28T07:10:40Z",
+    "commits": 391,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-fast-pnginfo",
@@ -4130,8 +4475,8 @@
     "stars": 2150,
     "issues": 37,
     "branch": "master",
-    "updated": "2025-01-21T08:58:36.000Z",
-    "commits": 1,
+    "updated": "2025-01-21T08:58:29Z",
+    "commits": 71,
     "status": 0,
     "note": ""
   },
@@ -4146,10 +4491,18 @@
       "manipulations"
     ],
     "added": "2023-10-01T00:00:00.000Z",
-    "long-description": "",
-    "note": "Lots of errors",
+    "created": "2023-08-28T10:46:27.000Z",
+    "pushed": "2024-07-10T08:40:20.000Z",
+    "long": "aigc-apps/sd-webui-EasyPhoto",
+    "size": 54726,
+    "stars": 5124,
+    "issues": 87,
     "branch": "",
-    "status": 5
+    "updated": "2024-07-10T08:40:20Z",
+    "commits": 191,
+    "status": 5,
+    "note": "Lots of errors",
+    "long-description": ""
   },
   {
     "name": "sd-webui-rich-text",
@@ -4214,21 +4567,32 @@
     "stars": 77,
     "issues": 18,
     "branch": "main",
-    "updated": "2025-07-24T06:53:39.000Z",
-    "commits": 1,
+    "updated": "2025-07-24T06:52:44Z",
+    "commits": 115,
     "status": 0,
     "note": ""
   },
   {
-    "name": "CivBrowser",
+    "name": "sd-webui-civbrowser",
     "url": "https://github.com/SignalFlagZ/sd-webui-civbrowser",
-    "description": "Extension to search and download Civitai models in multiple tabs",
+    "description": "Extension to search and download Civitai models in multiple tabs. Save model information. Send sample infotext to txt2img.",
     "tags": [
       "script",
       "tab",
       "online"
     ],
-    "added": "2023-10-02T00:00:00.000Z"
+    "added": "2023-10-02T00:00:00.000Z",
+    "created": "2023-02-08T13:37:20.000Z",
+    "pushed": "2026-12-12T14:32:53.000Z",
+    "long": "SignalFlagZ/sd-webui-civbrowser",
+    "size": 732,
+    "stars": 118,
+    "issues": 2,
+    "branch": "mod",
+    "updated": "2026-12-12T14:28:47Z",
+    "commits": 839,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-nsfw-filter",
@@ -4266,8 +4630,8 @@
     "stars": 269,
     "issues": 5,
     "branch": "",
-    "updated": "2026-10-24T16:21:45.000Z",
-    "commits": 1,
+    "updated": "2026-10-24T16:18:27Z",
+    "commits": 109,
     "status": 1,
     "note": "Very powerful, Aptro's Thumbs up!",
     "long-description": "enhances prompts and cross-attention, Permits negative prompts in prompts and positive prompts in negative."
@@ -4287,28 +4651,50 @@
     "stars": 226,
     "issues": 0,
     "branch": "main",
-    "updated": "2026-10-24T16:22:49.000Z",
-    "commits": 1,
+    "updated": "2026-10-24T16:22:49Z",
+    "commits": 71,
     "status": 0,
     "note": ""
   },
   {
-    "name": "DevDark theme",
+    "name": "stable-diffusion-webui-devdark",
     "url": "https://github.com/devdarktheme/stable-diffusion-webui-devdark",
-    "description": "Custom css based on Catppuccin, enable / disabled via extensions",
+    "description": "dedvdark theme for stable diffusion webui by AUTOMATIC1111",
     "tags": [
       "UI related"
     ],
-    "added": "2023-10-17T00:00:00.000Z"
+    "added": "2023-10-17T00:00:00.000Z",
+    "created": "2023-05-29T18:18:02.000Z",
+    "pushed": "2026-05-01T16:49:20.000Z",
+    "long": "devdarktheme/stable-diffusion-webui-devdark",
+    "size": 11,
+    "stars": 23,
+    "issues": 0,
+    "branch": "main",
+    "updated": "2026-05-01T16:49:14Z",
+    "commits": 10,
+    "status": 0,
+    "note": ""
   },
   {
-    "name": "auxiliary API",
+    "name": "webui-model-uploader",
     "url": "https://github.com/aria1th/webui-model-uploader",
     "description": "Adds API routes for uploading, removing, syncing models and etc",
     "tags": [
       "script"
     ],
-    "added": "2023-10-17T00:00:00.000Z"
+    "added": "2023-10-17T00:00:00.000Z",
+    "created": "2023-08-14T09:49:30.000Z",
+    "pushed": "2024-05-07T06:16:32.000Z",
+    "long": "aria1th/webui-model-uploader",
+    "size": 158,
+    "stars": 4,
+    "issues": 4,
+    "branch": "main",
+    "updated": "2024-05-07T06:16:28Z",
+    "commits": 83,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "TensorRT",
@@ -4319,19 +4705,38 @@
       "models"
     ],
     "added": "2023-10-19T00:00:00.000Z",
-    "long-description": "",
-    "note": "SDNext's Stable-fast is better",
+    "created": "2023-10-10T02:59:19.000Z",
+    "pushed": "2024-06-14T06:05:57.000Z",
+    "long": "NVIDIA/Stable-Diffusion-WebUI-TensorRT",
+    "size": 2487,
+    "stars": 1974,
+    "issues": 168,
     "branch": "",
-    "status": 5
+    "updated": "2024-03-13T17:21:16Z",
+    "commits": 12,
+    "status": 5,
+    "note": "SDNext's Stable-fast is better",
+    "long-description": ""
   },
   {
-    "name": "encrypt-image",
+    "name": "sd-encrypt-image",
     "url": "https://github.com/viyiviyi/sd-encrypt-image",
-    "description": "Encrypt and save the image to the disk to reduce the risk of acc",
+    "description": "stable-diffusion-webui 图片加密插件",
     "tags": [
       "script"
     ],
-    "added": "2023-10-19T00:00:00.000Z"
+    "added": "2023-10-19T00:00:00.000Z",
+    "created": "2023-10-08T05:19:28.000Z",
+    "pushed": "2024-09-24T14:41:16.000Z",
+    "long": "viyiviyi/sd-encrypt-image",
+    "size": 76,
+    "stars": 64,
+    "issues": 4,
+    "branch": "main",
+    "updated": "2024-09-24T14:41:12Z",
+    "commits": 77,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-nudenet-nsfw-censor",
@@ -4399,33 +4804,66 @@
   {
     "name": "sd-webui-facefusion",
     "url": "https://github.com/diffus-me/sd-webui-facefusion",
-    "description": "Video face swapper and enhancer.",
+    "description": "Next generation face swapper and enhancer",
     "tags": [
       "tab",
       "editing"
     ],
-    "added": "2023-11-01T00:00:00.000Z"
+    "added": "2023-11-01T00:00:00.000Z",
+    "created": "2023-09-25T08:13:53.000Z",
+    "pushed": "2024-07-08T15:03:58.000Z",
+    "long": "diffus-me/sd-webui-facefusion",
+    "size": 7802,
+    "stars": 102,
+    "issues": 25,
+    "branch": "main",
+    "updated": "2024-04-23T11:19:35Z",
+    "commits": 55,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "Hotshot-XL-Automatic1111",
     "url": "https://github.com/hotshotco/Hotshot-XL-Automatic1111",
-    "description": "State-of-the-art AI text-to-GIF model trained to work alongside ",
+    "description": "State-of-the-art AI text-to-GIF model trained to work alongside Stable Diffusion XL",
     "tags": [
       "tab",
       "animation"
     ],
-    "added": "2023-11-03T00:00:00.000Z"
+    "added": "2023-11-03T00:00:00.000Z",
+    "created": "2023-10-05T15:19:33.000Z",
+    "pushed": "2023-11-03T10:30:56.000Z",
+    "long": "hotshotco/Hotshot-XL-Automatic1111",
+    "size": 101,
+    "stars": 79,
+    "issues": 1,
+    "branch": "main",
+    "updated": "2023-11-03T10:30:56Z",
+    "commits": 45,
+    "status": 0,
+    "note": ""
   },
   {
-    "name": "Inpaint difference",
+    "name": "sd-webui-inpaint-difference",
     "url": "https://github.com/John-WL/sd-webui-inpaint-difference",
-    "description": "Use the difference between 2 images to generate an inpaint mask.",
+    "description": "A1111 extension to find the inpaint mask to use based on the difference between two images.",
     "tags": [
       "tab",
       "UI related",
       "manipulations"
     ],
-    "added": "2023-11-03T00:00:00.000Z"
+    "added": "2023-11-03T00:00:00.000Z",
+    "created": "2023-10-30T16:17:34.000Z",
+    "pushed": "2024-08-12T03:53:33.000Z",
+    "long": "PladsElsker/sd-webui-inpaint-difference",
+    "size": 120,
+    "stars": 56,
+    "issues": 0,
+    "branch": "main",
+    "updated": "2024-08-12T03:53:32Z",
+    "commits": 116,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-temporal",
@@ -4443,8 +4881,8 @@
     "stars": 31,
     "issues": 0,
     "branch": "master",
-    "updated": "2025-10-10T03:44:41.000Z",
-    "commits": 1,
+    "updated": "2024-09-26T00:44:31Z",
+    "commits": 250,
     "status": 0,
     "note": ""
   },
@@ -4459,10 +4897,18 @@
       "online"
     ],
     "added": "2023-11-05T00:00:00.000Z",
-    "long-description": "FaceChain is a deep-learning toolchain for generating your Digital-Twin",
-    "note": "not working but under investigation",
+    "created": "2023-08-10T10:46:54.000Z",
+    "pushed": "2025-06-06T09:32:00.000Z",
+    "long": "modelscope/facechain",
+    "size": 101027,
+    "stars": 9492,
+    "issues": 22,
     "branch": "",
-    "status": 5
+    "updated": "2025-06-06T09:32:00Z",
+    "commits": 424,
+    "status": 5,
+    "note": "not working but under investigation",
+    "long-description": "FaceChain is a deep-learning toolchain for generating your Digital-Twin"
   },
   {
     "name": "Stylez",
@@ -4484,21 +4930,32 @@
     "stars": 123,
     "issues": 5,
     "branch": "main",
-    "updated": "2024-02-12T16:20:59.000Z",
-    "commits": 1,
+    "updated": "2024-02-12T16:20:52Z",
+    "commits": 75,
     "status": 0,
     "note": ""
   },
   {
     "name": "sd-webui-panorama-tools",
     "url": "https://github.com/Flyguygx/sd-webui-panorama-tools",
-    "description": "Various tools for creating/editing/viewing 360 degree panoramic ",
+    "description": "Panorama editing tools for Automatic1111's Stable Diffusion WebUI",
     "tags": [
       "tab",
       "editing",
       "manipulations"
     ],
-    "added": "2023-11-06T00:00:00.000Z"
+    "added": "2023-11-06T00:00:00.000Z",
+    "created": "2023-11-06T01:51:44.000Z",
+    "pushed": "2025-01-23T00:35:55.000Z",
+    "long": "Flyguygx/sd-webui-panorama-tools",
+    "size": 19833,
+    "stars": 41,
+    "issues": 1,
+    "branch": "master",
+    "updated": "2025-01-23T00:35:55Z",
+    "commits": 56,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-extended-style-saver",
@@ -4538,8 +4995,8 @@
     "stars": 68,
     "issues": 3,
     "branch": "main",
-    "updated": "2024-04-22T04:28:12.000Z",
-    "commits": 1,
+    "updated": "2024-04-22T04:28:12Z",
+    "commits": 56,
     "status": 0,
     "note": ""
   },
@@ -4558,8 +5015,8 @@
     "stars": 10,
     "issues": 0,
     "branch": "main",
-    "updated": "2024-04-28T19:00:00.000Z",
-    "commits": 1,
+    "updated": "2023-11-13T15:24:49Z",
+    "commits": 10,
     "status": 0,
     "note": ""
   },
@@ -4579,8 +5036,8 @@
     "stars": 407,
     "issues": 11,
     "branch": "main",
-    "updated": "2026-02-10T19:46:03.000Z",
-    "commits": 1,
+    "updated": "2026-02-10T19:46:03Z",
+    "commits": 66,
     "status": 0,
     "note": ""
   },
@@ -4599,8 +5056,8 @@
     "stars": 23,
     "issues": 0,
     "branch": "master",
-    "updated": "2024-12-06T14:09:41.000Z",
-    "commits": 1,
+    "updated": "2024-12-06T14:09:35Z",
+    "commits": 15,
     "status": 0,
     "note": ""
   },
@@ -4829,8 +5286,8 @@
     "stars": 44,
     "issues": 5,
     "branch": "master",
-    "updated": "2024-04-22T06:35:06Z",
-    "commits": 37,
+    "updated": "2024-04-22T06:35:06.000Z",
+    "commits": 1,
     "status": 0,
     "note": ""
   },
@@ -5051,15 +5508,26 @@
     "note": ""
   },
   {
-    "name": "Inpaint background",
+    "name": "sd-webui-inpaint-background",
     "url": "https://github.com/John-WL/sd-webui-inpaint-background",
-    "description": "Use rembg to generate an inpaint mask. Adds a new operation mode",
+    "description": "Use rembg to generate an inpaint mask. Adds a new operation mode.",
     "tags": [
       "tab",
       "UI related",
       "manipulations"
     ],
-    "added": "2024-01-23T00:00:00.000Z"
+    "added": "2024-01-23T00:00:00.000Z",
+    "created": "2023-11-03T11:09:28.000Z",
+    "pushed": "2024-08-12T03:57:17.000Z",
+    "long": "PladsElsker/sd-webui-inpaint-background",
+    "size": 53,
+    "stars": 63,
+    "issues": 0,
+    "branch": "main",
+    "updated": "2024-08-12T03:57:17Z",
+    "commits": 40,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "stable-diffusion-webui-daam",
@@ -5150,12 +5618,23 @@
   {
     "name": "sd-webui-creaprompt",
     "url": "https://github.com/tritant/sd-webui-creaprompt",
-    "description": "This extension for A1111 generates wonderful prompts randomly",
+    "description": "generate prompt randomly",
     "tags": [
       "UI related",
       "prompting"
     ],
-    "added": "2024-02-09T00:00:00.000Z"
+    "added": "2024-02-09T00:00:00.000Z",
+    "created": "2024-02-07T22:32:21.000Z",
+    "pushed": "2024-11-19T15:30:26.000Z",
+    "long": "tritant/sd-webui-creaprompt",
+    "size": 667,
+    "stars": 73,
+    "issues": 0,
+    "branch": "main",
+    "updated": "2024-11-19T15:30:26Z",
+    "commits": 229,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-workflow",
@@ -5212,8 +5691,8 @@
     "stars": 8,
     "issues": 0,
     "branch": "main",
-    "updated": "2023-09-14T23:14:51.000Z",
-    "commits": 1,
+    "updated": "2023-09-14T23:14:48Z",
+    "commits": 4,
     "status": 0,
     "note": ""
   },
@@ -5234,8 +5713,8 @@
     "stars": 8,
     "issues": 2,
     "branch": "master",
-    "updated": "2026-09-25T17:28:13Z",
-    "commits": 21,
+    "updated": "2026-09-25T17:28:24.000Z",
+    "commits": 1,
     "status": 0,
     "note": ""
   },
@@ -5260,13 +5739,24 @@
     "note": ""
   },
   {
-    "name": "Clear Screen",
+    "name": "sd-webui-clear-screen",
     "url": "https://github.com/Haoming02/sd-webui-clear-screen",
-    "description": "Adds a button 🆑 to clear the console window",
+    "description": "An Extension for Automatic1111 Webui that allows you to clear the console",
     "tags": [
       "script"
     ],
-    "added": "2024-03-08T00:00:00.000Z"
+    "added": "2024-03-08T00:00:00.000Z",
+    "created": "2023-05-24T08:06:58.000Z",
+    "pushed": "2026-12-11T15:52:52.000Z",
+    "long": "Haoming02/sd-webui-clear-screen",
+    "size": 7,
+    "stars": 8,
+    "issues": 0,
+    "branch": "main",
+    "updated": "2026-12-11T15:52:50Z",
+    "commits": 10,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-image-comparison",
@@ -5289,13 +5779,24 @@
     "note": ""
   },
   {
-    "name": "SD Webui Tabs Extension",
+    "name": "sd-webui-tabs-extension",
     "url": "https://github.com/Haoming02/sd-webui-tabs-extension",
-    "description": "Reorganize extension accordion layout with tabs.",
+    "description": "An Extension for Automatic1111 Webui that organizes Extensions into Tabs",
     "tags": [
       "UI related"
     ],
-    "added": "2024-03-08T00:00:00.000Z"
+    "added": "2024-03-08T00:00:00.000Z",
+    "created": "2023-11-01T04:03:47.000Z",
+    "pushed": "2026-11-05T09:58:29.000Z",
+    "long": "Haoming02/sd-webui-tabs-extension",
+    "size": 290,
+    "stars": 107,
+    "issues": 0,
+    "branch": "main",
+    "updated": "2026-11-05T09:58:24Z",
+    "commits": 59,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-mosaic-outpaint",
@@ -5312,8 +5813,8 @@
     "stars": 119,
     "issues": 1,
     "branch": "master",
-    "updated": "2026-02-10T10:05:29Z",
-    "commits": 11,
+    "updated": "2026-02-10T10:05:30.000Z",
+    "commits": 1,
     "status": 0,
     "note": ""
   },
@@ -5392,8 +5893,8 @@
     "stars": 151,
     "issues": 0,
     "branch": "main",
-    "updated": "2025-06-30T04:28:39Z",
-    "commits": 33,
+    "updated": "2025-07-03T07:40:12.000Z",
+    "commits": 1,
     "status": 0,
     "note": ""
   },
@@ -5418,23 +5919,45 @@
     "note": ""
   },
   {
-    "name": "Easy Tag Insert",
+    "name": "sd-webui-easy-tag-insert",
     "url": "https://github.com/Haoming02/sd-webui-easy-tag-insert",
-    "description": "Button shortcuts for user-specified prompts",
+    "description": "An Extension for Automatic1111 Webui that helps inserting prompts",
     "tags": [
       "prompting"
     ],
-    "added": "2024-03-09T00:00:00.000Z"
+    "added": "2024-03-09T00:00:00.000Z",
+    "created": "2023-05-31T08:16:33.000Z",
+    "pushed": "2025-03-13T01:52:19.000Z",
+    "long": "Haoming02/sd-webui-easy-tag-insert",
+    "size": 390,
+    "stars": 54,
+    "issues": 0,
+    "branch": "main",
+    "updated": "2025-03-13T01:52:17Z",
+    "commits": 39,
+    "status": 0,
+    "note": ""
   },
   {
-    "name": "Token Downsampling",
+    "name": "sd-webui-token-downsampling",
     "url": "https://github.com/feffy380/sd-webui-token-downsampling",
-    "description": "ToDo implements an improved version of token merging (ToMe) to s",
+    "description": "Token Downsampling optimization for stable-diffusion-webui",
     "tags": [
       "script",
       "manipulations"
     ],
-    "added": "2024-03-10T00:00:00.000Z"
+    "added": "2024-03-10T00:00:00.000Z",
+    "created": "2024-03-08T21:43:59.000Z",
+    "pushed": "2024-04-22T05:38:20.000Z",
+    "long": "feffy380/sd-webui-token-downsampling",
+    "size": 13,
+    "stars": 25,
+    "issues": 3,
+    "branch": "main",
+    "updated": "2024-04-22T05:38:20.000Z",
+    "commits": 1,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-ar_xhox",
@@ -5457,15 +5980,26 @@
     "note": ""
   },
   {
-    "name": "Hires Fix Tweaks",
+    "name": "sd-webui-hires-fix-tweaks",
     "url": "https://github.com/w-e-w/sd-webui-hires-fix-tweaks",
-    "description": "Add additional options and features to hires fix - CFG, Batch co",
+    "description": "Add additional options and features to hires fix of Stable Diffusion web UI",
     "tags": [
       "script",
       "prompting",
       "manipulations"
     ],
-    "added": "2024-03-13T00:00:00.000Z"
+    "added": "2024-03-13T00:00:00.000Z",
+    "created": "2023-11-27T02:17:32.000Z",
+    "pushed": "2025-06-13T17:30:39.000Z",
+    "long": "w-e-w/sd-webui-hires-fix-tweaks",
+    "size": 251,
+    "stars": 43,
+    "issues": 7,
+    "branch": "main",
+    "updated": "2025-06-13T17:07:20Z",
+    "commits": 106,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "manga-editor-desu",
@@ -5481,7 +6015,7 @@
     "pushed": "2026-11-13T11:34:19.000Z",
     "long": "new-sankaku/manga-editor-desu",
     "size": 498842,
-    "stars": 414,
+    "stars": 413,
     "issues": 25,
     "branch": "main",
     "updated": "2026-08-30T17:00:13Z",
@@ -5528,15 +6062,26 @@
     "note": ""
   },
   {
-    "name": "DemoFusion",
+    "name": "sd-webui-demofusion",
     "url": "https://github.com/sebaxakerhtc/sd-webui-demofusion",
-    "description": "DemoFusion as a tab for WebUI. DemoFusion: Democratising High-Re",
+    "description": "A Demofusion extension for stable-diffusion-webui",
     "tags": [
       "script",
       "tab",
       "manipulations"
     ],
-    "added": "2024-04-03T00:00:00.000Z"
+    "added": "2024-04-03T00:00:00.000Z",
+    "created": "2024-03-26T00:25:46.000Z",
+    "pushed": "2024-04-21T13:53:35.000Z",
+    "long": "sebaxakerhtc/sd-webui-demofusion",
+    "size": 94,
+    "stars": 23,
+    "issues": 2,
+    "branch": "main",
+    "updated": "2024-04-21T13:53:33Z",
+    "commits": 85,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-incantations",
@@ -5596,8 +6141,8 @@
     "stars": 50,
     "issues": 0,
     "branch": "main",
-    "updated": "2024-04-07T21:40:03Z",
-    "commits": 24,
+    "updated": "2024-04-10T04:05:13.000Z",
+    "commits": 1,
     "status": 0,
     "note": ""
   },
@@ -5616,8 +6161,8 @@
     "stars": 16,
     "issues": 1,
     "branch": "master",
-    "updated": "2024-05-01T14:59:06Z",
-    "commits": 31,
+    "updated": "2024-05-01T14:59:10.000Z",
+    "commits": 1,
     "status": 0,
     "note": ""
   },
@@ -5658,8 +6203,8 @@
     "stars": 6,
     "issues": 0,
     "branch": "main",
-    "updated": "2024-05-08T19:42:58Z",
-    "commits": 16,
+    "updated": "2024-05-08T19:43:23.000Z",
+    "commits": 1,
     "status": 0,
     "note": ""
   },
@@ -5679,8 +6224,8 @@
     "stars": 22,
     "issues": 4,
     "branch": "main",
-    "updated": "2025-01-15T08:55:48.000Z",
-    "commits": 1,
+    "updated": "2025-01-15T08:55:37Z",
+    "commits": 69,
     "status": 0,
     "note": ""
   },
@@ -5746,14 +6291,25 @@
     "note": ""
   },
   {
-    "name": "Metadata Utils",
+    "name": "metadata_utils",
     "url": "https://github.com/Tzigo/metadata_utils",
-    "description": "metadata utils can read/write metadata from/to .safetensor files",
+    "description": "Metadata Utils can read metadata from .Savetensor files and also write them.",
     "tags": [
       "tab",
       "models"
     ],
-    "added": "2024-06-07T00:00:00.000Z"
+    "added": "2024-06-07T00:00:00.000Z",
+    "created": "2024-05-27T17:58:16.000Z",
+    "pushed": "2024-09-27T17:17:12.000Z",
+    "long": "Tzigo/metadata_utils",
+    "size": 55,
+    "stars": 8,
+    "issues": 0,
+    "branch": "main",
+    "updated": "2024-09-27T17:17:12Z",
+    "commits": 34,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "webui-fooocus-prompt-expansion",
@@ -5776,13 +6332,24 @@
     "note": ""
   },
   {
-    "name": "Bilingual Localization Refactored Fork",
+    "name": "sd-webui-bilingual-localization",
     "url": "https://github.com/bluelovers/sd-webui-bilingual-localization",
-    "description": "Refactored from journey-ad Bilingual translation, rewritten in T",
+    "description": "Stable Diffusion web UI bilingual localization extensions. SD WebUI双语对照翻译插件",
     "tags": [
       "UI related"
     ],
-    "added": "2024-06-11T00:00:00.000Z"
+    "added": "2024-06-11T00:00:00.000Z",
+    "created": "2023-08-23T02:46:02.000Z",
+    "pushed": "2026-11-20T05:59:56.000Z",
+    "long": "bluelovers/sd-webui-bilingual-localization",
+    "size": 741,
+    "stars": 5,
+    "issues": 2,
+    "branch": "main",
+    "updated": "2026-11-20T05:59:56.000Z",
+    "commits": 1,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-ppp",
@@ -5796,11 +6363,11 @@
     "pushed": "2026-11-22T10:38:51.000Z",
     "long": "zombieyang/sd-ppp",
     "size": 111866,
-    "stars": 2228,
-    "issues": 68,
+    "stars": 2230,
+    "issues": 69,
     "branch": "main",
-    "updated": "2026-11-22T10:38:49Z",
-    "commits": 469,
+    "updated": "2026-11-22T10:38:51.000Z",
+    "commits": 1,
     "status": 0,
     "note": ""
   },
@@ -6045,38 +6612,71 @@
     "stars": 3,
     "issues": 0,
     "branch": "master",
-    "updated": "2024-07-24T21:22:34Z",
-    "commits": 8,
+    "updated": "2024-07-24T21:22:38.000Z",
+    "commits": 1,
     "status": 0,
     "note": ""
   },
   {
-    "name": "Toggle light dark",
+    "name": "sd-webui-toggle-dark-light",
     "url": "https://github.com/light-and-ray/sd-webui-toggle-dark-light",
     "description": "A little button in top-right which toggles UI theme",
     "tags": [
       "UI related"
     ],
-    "added": "2024-07-17T00:00:00.000Z"
+    "added": "2024-07-17T00:00:00.000Z",
+    "created": "2024-07-12T13:31:01.000Z",
+    "pushed": "2024-07-12T13:43:14.000Z",
+    "long": "light-and-ray/sd-webui-toggle-dark-light",
+    "size": 39,
+    "stars": 6,
+    "issues": 0,
+    "branch": "master",
+    "updated": "2024-07-12T13:43:11Z",
+    "commits": 4,
+    "status": 0,
+    "note": ""
   },
   {
-    "name": "Manga Inpainting",
+    "name": "sd-webui-manga-inpainting",
     "url": "https://github.com/light-and-ray/sd-webui-manga-inpainting",
-    "description": "A network for removing something in manga. Requires controlnet a",
+    "description": "A network for removing something in manga. Extension for sd-webui",
     "tags": [
       "manipulations",
       "extras"
     ],
-    "added": "2024-07-17T00:00:00.000Z"
+    "added": "2024-07-17T00:00:00.000Z",
+    "created": "2024-07-12T15:48:43.000Z",
+    "pushed": "2024-07-26T21:09:24.000Z",
+    "long": "light-and-ray/sd-webui-manga-inpainting",
+    "size": 116864,
+    "stars": 14,
+    "issues": 1,
+    "branch": "master",
+    "updated": "2024-07-26T21:09:21Z",
+    "commits": 10,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-queue",
     "url": "https://github.com/nmygle/sd-queue",
-    "description": "It is an extension that provides an API primarily for queuing ta",
+    "description": "It is an extension that provides an API primarily for queuing tasks, using a simple task manager created with Pure Python's deque and threading.",
     "tags": [
       "script"
     ],
-    "added": "2024-07-21T00:00:00.000Z"
+    "added": "2024-07-21T00:00:00.000Z",
+    "created": "2023-09-29T15:27:00.000Z",
+    "pushed": "2024-07-21T04:38:09.000Z",
+    "long": "nmygle/sd-queue",
+    "size": 44,
+    "stars": 8,
+    "issues": 0,
+    "branch": "main",
+    "updated": "2024-07-21T04:38:09Z",
+    "commits": 29,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "chara-searcher",
@@ -6095,8 +6695,8 @@
     "stars": 38,
     "issues": 1,
     "branch": "main",
-    "updated": "2025-09-17T02:10:20.000Z",
-    "commits": 1,
+    "updated": "2025-04-13T03:11:26Z",
+    "commits": 56,
     "status": 0,
     "note": ""
   },
@@ -6157,20 +6757,31 @@
     "stars": 7,
     "issues": 0,
     "branch": "main",
-    "updated": "2024-07-25T22:35:57.000Z",
-    "commits": 1,
+    "updated": "2024-07-25T22:35:53Z",
+    "commits": 10,
     "status": 0,
     "note": ""
   },
   {
-    "name": "Face manipulations - extras",
+    "name": "sd-webui-face-manipulation-extras",
     "url": "https://github.com/light-and-ray/sd-webui-face-manipulation-extras",
-    "description": "Adds zerodim model zerodim-ffhq-x256 model into Extras tab. Chan",
+    "description": "zerodim-ffhq-x256 model in sd-webui",
     "tags": [
       "manipulations",
       "editing"
     ],
-    "added": "2024-07-29T00:00:00.000Z"
+    "added": "2024-07-29T00:00:00.000Z",
+    "created": "2024-07-13T10:47:03.000Z",
+    "pushed": "2024-08-01T16:52:39.000Z",
+    "long": "light-and-ray/sd-webui-face-manipulation-extras",
+    "size": 28191,
+    "stars": 20,
+    "issues": 2,
+    "branch": "master",
+    "updated": "2024-08-01T16:52:38Z",
+    "commits": 27,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-pnginfo-injection",
@@ -6196,11 +6807,22 @@
   {
     "name": "sd-webui-decadetw-auto-prompt-llm",
     "url": "https://github.com/xlinx/sd-webui-decadetw-auto-prompt-llm",
-    "description": "Auto Prompt with LLM. Read README.md, additional installation st",
+    "description": "sd-webui-auto-prompt-llm",
     "tags": [
       "prompting"
     ],
-    "added": "2024-08-09T00:00:00.000Z"
+    "added": "2024-08-09T00:00:00.000Z",
+    "created": "2024-07-29T08:53:44.000Z",
+    "pushed": "2025-07-01T22:28:59.000Z",
+    "long": "xlinx/sd-webui-decadetw-auto-prompt-llm",
+    "size": 15143,
+    "stars": 73,
+    "issues": 21,
+    "branch": "main",
+    "updated": "2025-07-01T22:28:14Z",
+    "commits": 94,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "Automatic1111-Geeky-Remb",
@@ -6218,8 +6840,8 @@
     "stars": 17,
     "issues": 3,
     "branch": "GeekyGhostDesigns",
-    "updated": "2024-10-24T03:25:27.000Z",
-    "commits": 1,
+    "updated": "2024-10-24T03:25:27Z",
+    "commits": 25,
     "status": 0,
     "note": ""
   },
@@ -6245,24 +6867,46 @@
     "note": ""
   },
   {
-    "name": "Diffusion Cocktail (Ditail)",
+    "name": "sd-webui-ditail",
     "url": "https://github.com/MAPS-research/sd-webui-ditail",
-    "description": "'Diffusion Cocktail' (Ditail) offers a training-free method for ",
+    "description": "Diffusion Cocktail Automatic 1111 Webui Extension",
     "tags": [
       "manipulations"
     ],
-    "added": "2024-09-17T00:00:00.000Z"
+    "added": "2024-09-17T00:00:00.000Z",
+    "created": "2024-01-31T16:03:30.000Z",
+    "pushed": "2024-09-17T08:39:28.000Z",
+    "long": "MAPS-research/sd-webui-ditail",
+    "size": 9392,
+    "stars": 19,
+    "issues": 1,
+    "branch": "main",
+    "updated": "2024-09-17T08:39:25Z",
+    "commits": 35,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-live-portrait",
     "url": "https://github.com/dimitribarbot/sd-webui-live-portrait",
-    "description": "This extension integrates LivePortrait into WebUI enabling effic",
+    "description": "LivePortrait for AUTOMATIC1111 Stable Diffusion WebUI",
     "tags": [
       "script",
       "tab",
       "editing"
     ],
-    "added": "2024-09-17T00:00:00.000Z"
+    "added": "2024-09-17T00:00:00.000Z",
+    "created": "2024-08-04T08:11:01.000Z",
+    "pushed": "2025-06-05T14:50:09.000Z",
+    "long": "dimitribarbot/sd-webui-live-portrait",
+    "size": 32327,
+    "stars": 79,
+    "issues": 6,
+    "branch": "main",
+    "updated": "2025-06-05T14:48:52Z",
+    "commits": 85,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "z-tipo-extension",
@@ -6308,23 +6952,45 @@
     "note": ""
   },
   {
-    "name": "Stable Horde Client",
+    "name": "stable-diffusion-webui-stable-horde",
     "url": "https://github.com/w-e-w/stable-diffusion-webui-stable-horde",
-    "description": "Stable Horde Client. Generate pictures using other user's PC. Us",
+    "description": "Stable Horde client for AUTOMATIC1111's Stable Diffusion Web UI",
     "tags": [
       "tab",
       "online"
     ],
-    "added": "2023-01-11T00:00:00.000Z"
+    "added": "2023-01-11T00:00:00.000Z",
+    "created": "2024-10-23T20:40:16.000Z",
+    "pushed": "2024-10-23T21:43:07.000Z",
+    "long": "w-e-w/stable-diffusion-webui-stable-horde",
+    "size": 61,
+    "stars": 0,
+    "issues": 0,
+    "branch": "main",
+    "updated": "2024-10-23T21:43:07Z",
+    "commits": 54,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-quickrecents",
     "url": "https://github.com/MINENEMA/sd-webui-quickrecents",
-    "description": "View recent generations and get their generation parameters stra",
+    "description": "Extension for stable diffusion webui to view recent generations and get their generation parameters",
     "tags": [
       "UI related"
     ],
-    "added": "2024-10-24T00:00:00.000Z"
+    "added": "2024-10-24T00:00:00.000Z",
+    "created": "2024-10-22T10:10:58.000Z",
+    "pushed": "2025-03-18T07:41:47.000Z",
+    "long": "MINENEMA/sd-webui-quickrecents",
+    "size": 1416,
+    "stars": 11,
+    "issues": 0,
+    "branch": "main",
+    "updated": "2025-03-18T07:41:47Z",
+    "commits": 34,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "lora-keywords-finder",
@@ -6412,13 +7078,24 @@
     "note": ""
   },
   {
-    "name": "SD Simple Dimension Preset",
+    "name": "sd-simple-dimension-preset",
     "url": "https://github.com/gutris1/sd-simple-dimension-preset",
-    "description": "a simple button to change width and height values under txt2img ",
+    "description": "a simple button to insert width and height values",
     "tags": [
       "UI related"
     ],
-    "added": "2024-12-25T00:00:00.000Z"
+    "added": "2024-12-25T00:00:00.000Z",
+    "created": "2024-12-20T14:24:28.000Z",
+    "pushed": "2026-05-08T13:02:32.000Z",
+    "long": "gutris1/sd-simple-dimension-preset",
+    "size": 24,
+    "stars": 29,
+    "issues": 0,
+    "branch": "master",
+    "updated": "2026-05-08T13:02:19Z",
+    "commits": 14,
+    "status": 0,
+    "note": ""
   },
   {
     "name": "sd-webui-style-organizer",
@@ -6463,20 +7140,100 @@
     "note": ""
   },
   {
+    "name": "sd-webui-resource-monitor",
+    "url": "https://github.com/Haoming02/sd-webui-resource-monitor",
+    "description": "An Extension for Automatic1111 Webui that displays the resource usage in real-time",
+    "tags": "",
+    "created": "2024-07-10T06:50:18.000Z",
+    "pushed": "2026-12-14T03:13:59.000Z",
+    "updated": "2026-11-17T09:50:57.000Z",
+    "long": "Haoming02/sd-webui-resource-monitor",
+    "size": 26,
+    "stars": 19,
+    "issues": 0,
+    "branch": "main",
+    "note": "",
+    "status": 6
+  },
+  {
+    "name": "lora-forge-alibaba-cloud",
+    "url": "https://github.com/misCandijay2025/lora-forge-alibaba-cloud",
+    "description": "LoRA Docker Auto Build and Aliyun Push Toolkit 2026",
+    "tags": "",
+    "created": "2026-09-21T21:44:25.000Z",
+    "pushed": "2026-12-14T00:15:47.000Z",
+    "updated": "2026-11-18T08:53:59.000Z",
+    "long": "misCandijay2025/lora-forge-alibaba-cloud",
+    "size": 852,
+    "stars": 57,
+    "issues": 0,
+    "branch": "main",
+    "note": "",
+    "status": 6
+  },
+  {
+    "name": "sd-webui-decode-tools",
+    "url": "https://github.com/sca-285/sd-webui-decode-tools",
+    "description": "Choose between Full VAE, Tiled VAE, and TAESD decoding in Forge-family WebUIs, balancing decode speed, VRAM use, and output quality.",
+    "tags": "",
+    "created": "2026-10-21T05:53:09.000Z",
+    "pushed": "2026-12-13T22:22:30.000Z",
+    "updated": "2026-10-21T05:59:10.000Z",
+    "long": "sca-285/sd-webui-decode-tools",
+    "size": 22,
+    "stars": 0,
+    "issues": 0,
+    "branch": "main",
+    "note": "",
+    "status": 6
+  },
+  {
+    "name": "infinite-image-browsing",
+    "url": "https://github.com/zanllp/infinite-image-browsing",
+    "description": "A full-featured image/video management app with AI-powered organization and semantic search. Supports metadata from  SD-webui, ComfyUI, Fooocus, NovelAI, StableSwarmUI, and more. Available as standalo",
+    "tags": "",
+    "created": "2023-03-07T18:26:27.000Z",
+    "pushed": "2026-12-13T19:48:00.000Z",
+    "updated": "2026-12-12T17:17:29.000Z",
+    "long": "zanllp/infinite-image-browsing",
+    "size": 62084,
+    "stars": 1389,
+    "issues": 25,
+    "branch": "main",
+    "note": "",
+    "status": 6
+  },
+  {
     "name": "lora-docker-aliyun-pipeline",
     "url": "https://github.com/nrodriguez1997/lora-docker-aliyun-pipeline",
     "description": "Automated LoRA Training Docker Builds for Alibaba Cloud 2026",
     "tags": "",
     "created": "2026-08-25T09:57:07.000Z",
-    "pushed": "2026-12-13T03:28:20.000Z",
+    "pushed": "2026-12-13T17:30:25.000Z",
     "updated": "2026-11-18T08:51:48.000Z",
     "long": "nrodriguez1997/lora-docker-aliyun-pipeline",
-    "size": 1622,
+    "size": 1633,
     "stars": 56,
     "issues": 0,
     "branch": "main",
     "note": "",
     "status": 6
+  },
+  {
+    "name": "sd-extension-chainner",
+    "url": "https://github.com/vladmandic/sd-extension-chainner",
+    "description": "SD.Next: Upscalers based on chaiNNer",
+    "tags": "",
+    "created": "2023-09-30T00:02:10.000Z",
+    "pushed": "2026-12-13T11:09:39.000Z",
+    "updated": "2026-10-24T14:11:21.000Z",
+    "long": "vladmandic/sd-extension-chainner",
+    "size": 326,
+    "stars": 13,
+    "issues": 0,
+    "branch": "main",
+    "note": "",
+    "status": 1
   },
   {
     "name": "gimp-stable-boy",
@@ -6490,38 +7247,6 @@
     "size": 18568,
     "stars": 404,
     "issues": 14,
-    "branch": "main",
-    "note": "",
-    "status": 6
-  },
-  {
-    "name": "lora-forge-alibaba-cloud",
-    "url": "https://github.com/misCandijay2025/lora-forge-alibaba-cloud",
-    "description": "LoRA Docker Auto Build and Aliyun Push Toolkit 2026",
-    "tags": "",
-    "created": "2026-09-21T21:44:25.000Z",
-    "pushed": "2026-12-12T19:02:12.000Z",
-    "updated": "2026-11-18T08:53:59.000Z",
-    "long": "misCandijay2025/lora-forge-alibaba-cloud",
-    "size": 835,
-    "stars": 57,
-    "issues": 0,
-    "branch": "main",
-    "note": "",
-    "status": 6
-  },
-  {
-    "name": "infinite-image-browsing",
-    "url": "https://github.com/zanllp/infinite-image-browsing",
-    "description": "A full-featured image/video management app with AI-powered organization and semantic search. Supports metadata from  SD-webui, ComfyUI, Fooocus, NovelAI, StableSwarmUI, and more. Available as standalo",
-    "tags": "",
-    "created": "2023-03-07T18:26:27.000Z",
-    "pushed": "2026-12-12T18:28:08.000Z",
-    "updated": "2026-12-12T17:17:29.000Z",
-    "long": "zanllp/infinite-image-browsing",
-    "size": 57798,
-    "stars": 1389,
-    "issues": 26,
     "branch": "main",
     "note": "",
     "status": 6
@@ -6605,22 +7330,6 @@
     "branch": "main",
     "note": "",
     "status": 6
-  },
-  {
-    "name": "sd-extension-chainner",
-    "url": "https://github.com/vladmandic/sd-extension-chainner",
-    "description": "SD.Next: Upscalers based on chaiNNer",
-    "tags": "",
-    "created": "2023-09-30T00:02:10.000Z",
-    "pushed": "2026-11-25T10:49:59.000Z",
-    "updated": "2026-10-24T14:11:21.000Z",
-    "long": "vladmandic/sd-extension-chainner",
-    "size": 325,
-    "stars": 13,
-    "issues": 0,
-    "branch": "main",
-    "note": "",
-    "status": 1
   },
   {
     "name": "sd-webui-auto-complete",
@@ -6712,22 +7421,6 @@
     "updated": "2026-10-21T10:57:45.000Z",
     "long": "GoofyAi/Queue-Button-for-Stable-Diffusion-WebUI-Forge-Neo",
     "size": 16,
-    "stars": 0,
-    "issues": 0,
-    "branch": "main",
-    "note": "",
-    "status": 6
-  },
-  {
-    "name": "sd-webui-decode-tools",
-    "url": "https://github.com/sca-285/sd-webui-decode-tools",
-    "description": "Choose between Full VAE, Tiled VAE, and TAESD decoding in Forge-family WebUIs, balancing decode speed, VRAM use, and output quality.",
-    "tags": "",
-    "created": "2026-10-21T05:53:09.000Z",
-    "pushed": "2026-10-21T05:53:29.000Z",
-    "updated": "2026-10-21T05:59:10.000Z",
-    "long": "sca-285/sd-webui-decode-tools",
-    "size": 8,
     "stars": 0,
     "issues": 0,
     "branch": "main",
@@ -7183,22 +7876,6 @@
     "status": 6
   },
   {
-    "name": "sd-webui-resource-monitor",
-    "url": "https://github.com/Haoming02/sd-webui-resource-monitor",
-    "description": "An Extension for Automatic1111 Webui that displays the resource usage in real-time",
-    "tags": "",
-    "created": "2024-07-10T06:50:18.000Z",
-    "pushed": "2026-02-12T19:32:23.000Z",
-    "updated": "2026-11-17T09:50:57.000Z",
-    "long": "Haoming02/sd-webui-resource-monitor",
-    "size": 26,
-    "stars": 19,
-    "issues": 1,
-    "branch": "main",
-    "note": "",
-    "status": 6
-  },
-  {
     "name": "sd-webui-wanvideo",
     "url": "https://github.com/spawner1145/sd-webui-wanvideo",
     "description": "太菜了，看不懂kj nodes，所以直接用diffusers了(",
@@ -7616,13 +8293,13 @@
   },
   {
     "name": "Stable-Diffusion-WebUI-TensorRT-Enhanced",
-    "url": "https://github.com/Yomisana/Stable-Diffusion-WebUI-TensorRT-Enhanced",
+    "url": "https://github.com/yomisana-archive/Stable-Diffusion-WebUI-TensorRT-Enhanced",
     "description": "TensorRT Extension for Stable Diffusion Web UI (Enhanced)",
     "tags": "",
     "created": "2024-05-14T08:29:37.000Z",
     "pushed": "2025-02-12T09:12:38.000Z",
-    "updated": "2026-06-23T09:40:33.000Z",
-    "long": "Yomisana/Stable-Diffusion-WebUI-TensorRT-Enhanced",
+    "updated": "2026-12-13T13:54:56.000Z",
+    "long": "yomisana-archive/Stable-Diffusion-WebUI-TensorRT-Enhanced",
     "size": 13824,
     "stars": 15,
     "issues": 0,
@@ -7653,10 +8330,10 @@
     "tags": "",
     "created": "2023-09-23T05:22:12.000Z",
     "pushed": "2025-01-28T06:11:51.000Z",
-    "updated": "2026-12-11T08:40:11.000Z",
+    "updated": "2026-12-13T07:35:57.000Z",
     "long": "Gourieff/sd-webui-reactor-sfw",
     "size": 1432,
-    "stars": 311,
+    "stars": 310,
     "issues": 26,
     "branch": "main",
     "note": "",
@@ -7729,7 +8406,7 @@
     "pushed": "2025-01-28T06:11:51.000Z",
     "long": "Gourieff/sd-webui-reactor-sfw",
     "size": 1432,
-    "stars": 311,
+    "stars": 310,
     "issues": 26,
     "branch": "",
     "updated": "2025-01-28T06:10:25Z",
@@ -7818,9 +8495,9 @@
     "tags": "",
     "added": null,
     "created": "2024-01-08T14:44:22.000Z",
-    "pushed": "2026-12-11T12:04:03.000Z",
+    "pushed": "2026-12-13T22:31:41.000Z",
     "long": "BinaryQuantumSoul/sdnext-modernui",
-    "size": 26756,
+    "size": 26870,
     "stars": 39,
     "issues": 7,
     "branch": "main",
