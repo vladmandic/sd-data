@@ -188,7 +188,7 @@
     "pushed": "2026-11-16T15:50:02.000Z",
     "long": "d8ahazard/sd_dreambooth_extension",
     "size": 13737,
-    "stars": 1882,
+    "stars": 1883,
     "issues": 1,
     "branch": "main",
     "updated": "2025-09-17T21:59:03Z",
@@ -523,7 +523,7 @@
     "pushed": "2026-12-18T18:44:50.000Z",
     "long": "zanllp/infinite-image-browsing",
     "size": 61395,
-    "stars": 1395,
+    "stars": 1396,
     "issues": 21,
     "branch": "",
     "updated": "2026-12-18T18:44:49Z",
@@ -1567,7 +1567,7 @@
     "pushed": "2024-08-12T13:06:00.000Z",
     "long": "Mikubill/sd-webui-controlnet",
     "size": 18436,
-    "stars": 17770,
+    "stars": 17769,
     "issues": 172,
     "branch": "main",
     "updated": "2024-07-25T20:52:52Z",
@@ -1941,24 +1941,13 @@
     "note": ""
   },
   {
-    "name": "stable-diffusion-webui-aesthetic-image-scorer",
+    "name": "Aesthetic Image Scorer",
     "url": "https://github.com/tsngo/stable-diffusion-webui-aesthetic-image-scorer",
-    "description": "Calculates aesthetic score for generated images using CLIP+MLP Aesthetic Score Predictor based on Chad Scorer",
+    "description": "Calculates aesthetic score for generated images using CLIP+MLP A",
     "tags": [
       "query"
     ],
-    "added": "2022-11-01T00:00:00.000Z",
-    "created": "2022-10-23T20:48:55.000Z",
-    "pushed": "2023-01-16T21:31:55.000Z",
-    "long": "tsngo/stable-diffusion-webui-aesthetic-image-scorer",
-    "size": 840,
-    "stars": 145,
-    "issues": 17,
-    "branch": "main",
-    "updated": "2022-12-11T05:52:39Z",
-    "commits": 21,
-    "status": 0,
-    "note": ""
+    "added": "2022-11-01T00:00:00.000Z"
   },
   {
     "name": "sd-extension-aesthetic-scorer",
@@ -2136,7 +2125,7 @@
     "pushed": "2023-10-23T01:48:26.000Z",
     "long": "s9roll7/ebsynth_utility",
     "size": 58233,
-    "stars": 1269,
+    "stars": 1270,
     "issues": 90,
     "branch": "main",
     "updated": "2023-10-23T01:48:26Z",
@@ -2185,126 +2174,60 @@
     "note": ""
   },
   {
-    "name": "sd-3dmodel-loader",
+    "name": "3D Model&Pose Loader",
     "url": "https://github.com/jtydhr88/sd-3dmodel-loader",
-    "description": "A custom extension for stable diffusion webui to load local 3D model/animation",
+    "description": "Load your 3D model/animation inside webui, or edit model pose as",
     "tags": [
       "tab"
     ],
-    "added": "2023-03-11T00:00:00.000Z",
-    "created": "2023-03-06T01:39:23.000Z",
-    "pushed": "2023-09-12T01:35:02.000Z",
-    "long": "jtydhr88/sd-3dmodel-loader",
-    "size": 70612,
-    "stars": 248,
-    "issues": 8,
-    "branch": "master",
-    "updated": "2023-09-11T23:58:28Z",
-    "commits": 130,
-    "status": 0,
-    "note": ""
+    "added": "2023-03-11T00:00:00.000Z"
   },
   {
-    "name": "corridor-crawler-outpainting",
+    "name": "Corridor Crawler Outpainting",
     "url": "https://github.com/brick2face/corridor-crawler-outpainting",
-    "description": "An automatic1111 extension for generating hallways with Stable Diffusion",
+    "description": "Generate hallways with the depth-to-image model at 512 resolutio",
     "tags": [
       "tab"
     ],
-    "added": "2023-03-11T00:00:00.000Z",
-    "created": "2023-03-08T18:44:03.000Z",
-    "pushed": "2023-03-28T23:58:24.000Z",
-    "long": "brick2face/corridor-crawler-outpainting",
-    "size": 9839,
-    "stars": 35,
-    "issues": 1,
-    "branch": "main",
-    "updated": "2023-03-28T23:58:24Z",
-    "commits": 16,
-    "status": 0,
-    "note": ""
+    "added": "2023-03-11T00:00:00.000Z"
   },
   {
-    "name": "sd-webui-panorama-viewer",
+    "name": "Panorama Viewer",
     "url": "https://github.com/GeorgLegato/sd-webui-panorama-viewer",
-    "description": "Sends rendered SD_auto1111 images quickly to this panorama (hdri, equirectangular) viewer",
+    "description": "Provides a tab to display equirectangular images in interactive ",
     "tags": [
       "tab"
     ],
-    "added": "2023-03-11T00:00:00.000Z",
-    "created": "2023-03-05T16:11:10.000Z",
-    "pushed": "2023-10-22T18:54:07.000Z",
-    "long": "GeorgLegato/sd-webui-panorama-viewer",
-    "size": 3581,
-    "stars": 178,
-    "issues": 4,
-    "branch": "main",
-    "updated": "2023-10-22T18:54:07Z",
-    "commits": 85,
-    "status": 0,
-    "note": ""
+    "added": "2023-03-11T00:00:00.000Z"
   },
   {
     "name": "db-storage1111",
     "url": "https://github.com/takoyaro/db-storage1111",
-    "description": "automatic1111's stable-diffusion-webui extension for storing images to a database",
+    "description": "Enables the storage of pictures and their metadata in a MongoDB ",
     "tags": [
       "script"
     ],
-    "added": "2023-03-12T00:00:00.000Z",
-    "created": "2023-03-10T09:41:20.000Z",
-    "pushed": "2023-10-02T03:44:08.000Z",
-    "long": "takoyaro/db-storage1111",
-    "size": 9,
-    "stars": 49,
-    "issues": 1,
-    "branch": "main",
-    "updated": "2023-10-02T03:44:08Z",
-    "commits": 11,
-    "status": 0,
-    "note": ""
+    "added": "2023-03-12T00:00:00.000Z"
   },
   {
     "name": "stable-diffusion-webui-rembg",
     "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui-rembg",
-    "description": "Removes backgrounds from pictures. Extension for webui.",
+    "description": "Removes backgrounds from pictures.",
     "tags": [
       "script",
       "extras"
     ],
-    "added": "2023-03-12T00:00:00.000Z",
-    "created": "2023-03-12T15:32:44.000Z",
-    "pushed": "2024-04-14T16:08:42.000Z",
-    "long": "AUTOMATIC1111/stable-diffusion-webui-rembg",
-    "size": 1029,
-    "stars": 1365,
-    "issues": 40,
-    "branch": "master",
-    "updated": "2023-12-30T13:04:03Z",
-    "commits": 16,
-    "status": 0,
-    "note": ""
+    "added": "2023-03-12T00:00:00.000Z"
   },
   {
     "name": "sd-webui-tunnels",
     "url": "https://github.com/Bing-su/sd-webui-tunnels",
-    "description": "Tunneling extension for automatic1111 sd-webui",
+    "description": "Add alternatives to the default tunneling methods. (including cl",
     "tags": [
       "script",
       "online"
     ],
-    "added": "2023-03-13T00:00:00.000Z",
-    "created": "2023-02-09T13:18:45.000Z",
-    "pushed": "2024-03-13T00:47:23.000Z",
-    "long": "Bing-su/sd-webui-tunnels",
-    "size": 15,
-    "stars": 87,
-    "issues": 7,
-    "branch": "main",
-    "updated": "2023-05-10T12:08:31Z",
-    "commits": 23,
-    "status": 0,
-    "note": ""
+    "added": "2023-03-13T00:00:00.000Z"
   },
   {
     "name": "sd-webui-3d-open-pose-editor",
@@ -2329,63 +2252,30 @@
   {
     "name": "sd-webui-enable-checker",
     "url": "https://github.com/shirayu/sd-webui-enable-checker",
-    "description": "Checker of \"enable\" statuses in SD Web UI",
+    "description": "Switch background color by clicking the Enable buttons in SD Web",
     "tags": [
       "script"
     ],
-    "added": "2023-03-19T00:00:00.000Z",
-    "created": "2023-03-06T13:58:32.000Z",
-    "pushed": "2025-08-27T03:19:22.000Z",
-    "long": "shirayu/sd-webui-enable-checker",
-    "size": 675,
-    "stars": 59,
-    "issues": 2,
-    "branch": "main",
-    "updated": "2025-08-27T03:19:20Z",
-    "commits": 315,
-    "status": 0,
-    "note": ""
+    "added": "2023-03-19T00:00:00.000Z"
   },
   {
     "name": "stable-diffusion-webui-state",
     "url": "https://github.com/ilian6806/stable-diffusion-webui-state",
-    "description": "Stable Diffusion extension that preserves ui state",
+    "description": "Preserves the UI state after reload/restart.",
     "tags": [
       "script"
     ],
-    "added": "2023-03-19T00:00:00.000Z",
-    "created": "2023-03-19T13:45:28.000Z",
-    "pushed": "2025-12-28T21:05:43.000Z",
-    "long": "ilian6806/stable-diffusion-webui-state",
-    "size": 99,
-    "stars": 337,
-    "issues": 4,
-    "branch": "main",
-    "updated": "2025-12-28T21:05:43Z",
-    "commits": 88,
-    "status": 0,
-    "note": ""
+    "added": "2023-03-19T00:00:00.000Z"
   },
   {
-    "name": "sd-webui-text2video",
+    "name": "text2video",
     "url": "https://github.com/kabachuha/sd-webui-text2video",
-    "description": "Auto1111 extension implementing text2video diffusion models (like ModelScope or VideoCrafter) using only Auto1111 webui dependencies",
+    "description": "Brings a range of true text2video models, such as ModelScope and",
     "tags": [
       "tab",
       "animation"
     ],
-    "added": "2023-03-19T00:00:00.000Z",
-    "created": "2023-03-19T20:40:23.000Z",
-    "pushed": "2024-07-14T07:14:03.000Z",
-    "long": "kabachuha/sd-webui-text2video",
-    "size": 817,
-    "stars": 1317,
-    "issues": 46,
-    "branch": "main",
-    "updated": "2024-01-11T07:49:56Z",
-    "commits": 511,
-    "status": 0,
-    "note": ""
+    "added": "2023-03-19T00:00:00.000Z"
   },
   {
     "name": "sd-webui-aspect-ratio-helper",
@@ -2410,24 +2300,13 @@
     "note": ""
   },
   {
-    "name": "canvas-zoom",
+    "name": "Canvas Zoom",
     "url": "https://github.com/richrobber2/canvas-zoom",
-    "description": "zoom and pan functionality ",
+    "description": "Added the ability to scale Inpaint, Sketch, and Inpaint Sketch. ",
     "tags": [
       "UI related"
     ],
-    "added": "2023-03-27T00:00:00.000Z",
-    "created": "2023-02-27T09:06:55.000Z",
-    "pushed": "2024-09-06T08:19:10.000Z",
-    "long": "richrobber2/canvas-zoom",
-    "size": 93411,
-    "stars": 359,
-    "issues": 5,
-    "branch": "main",
-    "updated": "2024-08-13T12:02:30Z",
-    "commits": 309,
-    "status": 0,
-    "note": ""
+    "added": "2023-03-27T00:00:00.000Z"
   },
   {
     "name": "sd-webui-regional-prompter",
@@ -2450,24 +2329,13 @@
     "note": ""
   },
   {
-    "name": "stable-diffusion-webui-auto-translate-language",
+    "name": "Auto Translate",
     "url": "https://github.com/hyd998877/stable-diffusion-webui-auto-translate-language",
-    "description": "Language extension allows users to write prompts in their native language and automatically translate UI, without the need to manually download configuration files. New plugins can also be translated.",
+    "description": "Language extension allows users to write prompts in their native",
     "tags": [
       "UI related"
     ],
-    "added": "2023-03-24T00:00:00.000Z",
-    "created": "2023-03-23T16:49:52.000Z",
-    "pushed": "2023-05-30T07:04:11.000Z",
-    "long": "hyd998877/stable-diffusion-webui-auto-translate-language",
-    "size": 934,
-    "stars": 34,
-    "issues": 4,
-    "branch": "main",
-    "updated": "2023-05-30T07:04:06Z",
-    "commits": 26,
-    "status": 0,
-    "note": ""
+    "added": "2023-03-24T00:00:00.000Z"
   },
   {
     "name": "prompt_translator",
@@ -2533,25 +2401,14 @@
     "note": ""
   },
   {
-    "name": "sd-discord-rich_presence",
+    "name": "Discord - Dynamic Rich Presence",
     "url": "https://github.com/davehornik/sd-discord-rich_presence",
-    "description": "Discord Rich Presence  for AUTOMATIC1111's Stable Diffusion WebUI",
+    "description": "Will show your current sd model selected. Also showing if you ar",
     "tags": [
       "online",
       "script"
     ],
-    "added": "2023-04-04T00:00:00.000Z",
-    "created": "2023-03-31T23:41:23.000Z",
-    "pushed": "2024-10-27T18:03:09.000Z",
-    "long": "davehornik/sd-discord-rich_presence",
-    "size": 269,
-    "stars": 23,
-    "issues": 1,
-    "branch": "master",
-    "updated": "2024-10-27T18:03:09Z",
-    "commits": 34,
-    "status": 0,
-    "note": ""
+    "added": "2023-04-04T00:00:00.000Z"
   },
   {
     "name": "PBRemTools",
@@ -2597,44 +2454,22 @@
   {
     "name": "sd-canvas-editor",
     "url": "https://github.com/jtydhr88/sd-canvas-editor",
-    "description": "A custom extension for sd-webui that integrated a full capability canvas editor which you can use layer, text, image, elements, etc",
+    "description": "A full capability canvas editor which you can use layer, text, i",
     "tags": [
       "tab",
       "online"
     ],
-    "added": "2023-04-13T00:00:00.000Z",
-    "created": "2023-04-13T11:32:28.000Z",
-    "pushed": "2025-12-03T18:33:03.000Z",
-    "long": "jtydhr88/sd-canvas-editor",
-    "size": 12208,
-    "stars": 158,
-    "issues": 6,
-    "branch": "master",
-    "updated": "2025-12-03T18:33:03Z",
-    "commits": 28,
-    "status": 0,
-    "note": ""
+    "added": "2023-04-13T00:00:00.000Z"
   },
   {
-    "name": "infinite-zoom-automatic1111-webui",
+    "name": "Infinite Zoom",
     "url": "https://github.com/v8hid/infinite-zoom-automatic1111-webui",
-    "description": "infinite zoom effect extension for AUTOMATIC1111's webui - stable diffusion ",
+    "description": "allows users to create infinite zoom effect videos using stable ",
     "tags": [
       "tab",
       "animation"
     ],
-    "added": "2023-04-13T00:00:00.000Z",
-    "created": "2023-03-23T09:19:22.000Z",
-    "pushed": "2026-02-08T05:45:36.000Z",
-    "long": "v8hid/infinite-zoom-automatic1111-webui",
-    "size": 1658,
-    "stars": 671,
-    "issues": 16,
-    "branch": "main",
-    "updated": "2024-05-17T11:39:23Z",
-    "commits": 161,
-    "status": 0,
-    "note": ""
+    "added": "2023-04-13T00:00:00.000Z"
   },
   {
     "name": "stable-diffusion-webui-eyemask",
@@ -3517,7 +3352,7 @@
     "pushed": "2024-06-26T12:51:53.000Z",
     "long": "OpenTalker/SadTalker",
     "size": 94371,
-    "stars": 14260,
+    "stars": 14262,
     "issues": 679,
     "branch": "",
     "updated": "2023-10-10T16:10:21Z",
@@ -5097,8 +4932,8 @@
     "stars": 82,
     "issues": 20,
     "branch": "master",
-    "updated": "2025-01-31T03:45:16.000Z",
-    "commits": 1,
+    "updated": "2025-01-30T05:49:43Z",
+    "commits": 255,
     "status": 0,
     "note": ""
   },
@@ -5137,8 +4972,8 @@
     "stars": 222,
     "issues": 14,
     "branch": "",
-    "updated": "2023-12-23T17:35:10.000Z",
-    "commits": 1,
+    "updated": "2023-12-23T17:35:10Z",
+    "commits": 21,
     "status": 2,
     "note": "extension from https://gist.github.com/kohya-ss/3f774da220df102548093a7abc8538ed",
     "long-description": ""
@@ -5587,8 +5422,8 @@
     "stars": 11,
     "issues": 1,
     "branch": "main",
-    "updated": "2024-10-19T16:50:16.000Z",
-    "commits": 1,
+    "updated": "2024-10-19T16:49:08Z",
+    "commits": 27,
     "status": 0,
     "note": ""
   },
@@ -5813,8 +5648,8 @@
     "stars": 119,
     "issues": 1,
     "branch": "master",
-    "updated": "2026-02-10T10:05:30.000Z",
-    "commits": 1,
+    "updated": "2026-02-10T10:05:29Z",
+    "commits": 11,
     "status": 0,
     "note": ""
   },
@@ -5974,8 +5809,8 @@
     "stars": 40,
     "issues": 0,
     "branch": "main",
-    "updated": "2024-03-15T12:36:15.000Z",
-    "commits": 1,
+    "updated": "2024-03-15T12:36:11Z",
+    "commits": 39,
     "status": 0,
     "note": ""
   },
@@ -6099,8 +5934,8 @@
     "stars": 150,
     "issues": 22,
     "branch": "master",
-    "updated": "2025-04-24T01:25:58.000Z",
-    "commits": 1,
+    "updated": "2024-08-05T03:03:30Z",
+    "commits": 350,
     "status": 0,
     "note": ""
   },
@@ -6161,8 +5996,8 @@
     "stars": 16,
     "issues": 1,
     "branch": "master",
-    "updated": "2024-05-01T14:59:10.000Z",
-    "commits": 1,
+    "updated": "2024-05-01T14:59:06Z",
+    "commits": 31,
     "status": 0,
     "note": ""
   },
@@ -6363,7 +6198,7 @@
     "pushed": "2026-11-22T10:38:51.000Z",
     "long": "zombieyang/sd-ppp",
     "size": 111866,
-    "stars": 2233,
+    "stars": 2232,
     "issues": 70,
     "branch": "main",
     "updated": "2026-11-22T10:38:49Z",
@@ -6922,7 +6757,7 @@
     "pushed": "2026-10-22T22:25:49.000Z",
     "long": "KohakuBlueleaf/z-tipo-extension",
     "size": 7694,
-    "stars": 655,
+    "stars": 656,
     "issues": 6,
     "branch": "main",
     "updated": "2026-10-22T22:25:48Z",
@@ -7145,10 +6980,10 @@
     "description": "LoRA Docker Auto Build and Aliyun Push Toolkit 2026",
     "tags": "",
     "created": "2026-09-21T21:44:25.000Z",
-    "pushed": "2026-12-22T04:36:28.000Z",
+    "pushed": "2026-12-22T12:14:30.000Z",
     "updated": "2026-11-18T08:53:59.000Z",
     "long": "misCandijay2025/lora-forge-alibaba-cloud",
-    "size": 1113,
+    "size": 1122,
     "stars": 57,
     "issues": 0,
     "branch": "main",
@@ -7161,11 +6996,27 @@
     "description": "Automated LoRA Training Docker Builds for Alibaba Cloud 2026",
     "tags": "",
     "created": "2026-08-25T09:57:07.000Z",
-    "pushed": "2026-12-22T03:57:10.000Z",
+    "pushed": "2026-12-22T11:54:47.000Z",
     "updated": "2026-11-18T08:51:48.000Z",
     "long": "nrodriguez1997/lora-docker-aliyun-pipeline",
-    "size": 1956,
+    "size": 1968,
     "stars": 56,
+    "issues": 0,
+    "branch": "main",
+    "note": "",
+    "status": 6
+  },
+  {
+    "name": "sd-webui-prompt-refiner",
+    "url": "https://github.com/AMGarkin/sd-webui-prompt-refiner",
+    "description": "Rewrite and expand image prompts using a supported text encoder you already have in Forge Neo.",
+    "tags": "",
+    "created": "2026-11-14T14:27:35.000Z",
+    "pushed": "2026-12-22T08:04:35.000Z",
+    "updated": "2026-12-20T05:56:50.000Z",
+    "long": "AMGarkin/sd-webui-prompt-refiner",
+    "size": 278,
+    "stars": 5,
     "issues": 0,
     "branch": "main",
     "note": "",
@@ -7210,27 +7061,11 @@
     "tags": "",
     "created": "2023-03-07T18:26:27.000Z",
     "pushed": "2026-12-18T18:44:50.000Z",
-    "updated": "2026-12-20T10:28:42.000Z",
+    "updated": "2026-12-22T18:24:42.000Z",
     "long": "zanllp/infinite-image-browsing",
     "size": 61395,
-    "stars": 1395,
+    "stars": 1396,
     "issues": 21,
-    "branch": "main",
-    "note": "",
-    "status": 6
-  },
-  {
-    "name": "sd-webui-prompt-refiner",
-    "url": "https://github.com/AMGarkin/sd-webui-prompt-refiner",
-    "description": "Rewrite and expand image prompts using a supported text encoder you already have in Forge Neo.",
-    "tags": "",
-    "created": "2026-11-14T14:27:35.000Z",
-    "pushed": "2026-12-17T21:37:42.000Z",
-    "updated": "2026-12-20T05:56:50.000Z",
-    "long": "AMGarkin/sd-webui-prompt-refiner",
-    "size": 275,
-    "stars": 5,
-    "issues": 0,
     "branch": "main",
     "note": "",
     "status": 6
